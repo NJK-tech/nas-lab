@@ -202,3 +202,4 @@ ol.patents .pub{border-top:1px solid var(--line);padding:14px 0}
 .alum small{display:block;color:var(--mute);font-size:.8rem;line-height:1.35}
 .alum-now{display:inline-block;margin-top:4px;font-size:.8rem;font-weight:600;color:var(--deep)}
 @media (max-width:700px){.people-grid{grid-template-columns:1fr}.portrait{width:80px;height:100px}}
+.privacy{display:inline-block;margin-top:6px;font-size:.75rem;color:#8a90a0}

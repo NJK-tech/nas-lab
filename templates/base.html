@@ -10,7 +10,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Inter:wght@400;500;600&family=Noto+Sans+KR:wght@400;500&display=swap" rel="stylesheet">
 <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/css/style.css">
-</head>
+{% if lab.analytics_id %}<script async src="https://www.googletagmanager.com/gtag/js?id={{ lab.analytics_id }}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','{{ lab.analytics_id }}');</script>
+{% endif %}</head>
 <body class="page-{{ page }}">
 <header class="site-header">
   <div class="wrap header-inner">
@@ -36,7 +38,7 @@
       <b>{{ lab.name }}</b> · {{ lab.name_ko }}<br>
       {{ lab.department }}, {{ lab.university }}
     </div>
-    <div class="footer-meta">{{ lab.contact.office }}<br><a href="mailto:{{ lab.professor.email }}">{{ lab.professor.email }}</a></div>
+    <div class="footer-meta">{{ lab.contact.office }}<br><a href="mailto:{{ lab.professor.email }}">{{ lab.professor.email }}</a><br><small class="privacy">This site uses Google Analytics cookies to collect anonymous visit statistics.</small></div>
   </div>
 </footer>
 </body>

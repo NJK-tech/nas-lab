@@ -1,5 +1,6 @@
 name: Nano-AI Semiconductor Laboratory
 short_name: NAS Lab
+analytics_id: G-QXEP68SDPP   # Google Analytics 4 측정 ID
 name_ko: 나노인공지능반도체연구실
 university: Seoul National University of Science and Technology (SeoulTech)
 department: Department of Semiconductor Engineering
