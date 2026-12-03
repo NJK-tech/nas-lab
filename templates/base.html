@@ -8,19 +8,20 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Inter:wght@400;500;600&family=Noto+Sans+KR:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body class="page-{{ page }}">
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="index.html">
-      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      {% include "art/logo.svg" %}
       <span class="brand-text"><b>{{ lab.short_name }}</b><small>{{ lab.name }}</small></span>
     </a>
     <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menu">
     <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span></label>
     <nav class="site-nav">
-      {% for p, label in [("people","People"),("research","Research"),("publications","Publications"),("news","News"),("gallery","Gallery"),("contact","Contact")] %}
+      {% for p, label in [("people","People"),("research","Research"),("funding","Funding"),("publications","Publications"),("news","News"),("gallery","Gallery"),("contact","Contact")] %}
       <a href="{{ p }}.html"{% if page == p %} class="active"{% endif %}>{{ label }}</a>
       {% endfor %}
     </nav>

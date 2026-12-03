@@ -10,16 +10,8 @@
     <p class="research-desc">{{ r.description }}</p>
     <ul class="keywords">{% for k in r.keywords %}<li>{{ k }}</li>{% endfor %}</ul>
   </div>
-  {% if r.image %}<figure><img src="{{ r.image }}" alt="{{ r.title }}" loading="lazy" onerror="this.parentElement.remove()"></figure>{% endif %}
+  <figure class="research-art">{% include "art/" ~ r.art ~ ".svg" %}</figure>
 </section>
 {% endfor %}
-<section class="wrap section funding" id="funding">
-  <h2>Research Funding</h2>
-  {% for label, rows in [("Current and upcoming", funding_current), ("Completed", funding_past), ("Education programs", education)] %}{% if rows %}
-  <h3 class="group-title">{{ label }} <span>{{ rows | length }}</span></h3>
-  <ul class="fund-list">
-    {% for f in rows %}<li><span class="fund-period">{{ f.start.strftime("%Y.%m") }} – {{ f.end.strftime("%Y.%m") }}</span><div><b>{{ f.title }}</b><small>{{ f.sponsor }}</small></div></li>{% endfor %}
-  </ul>
-  {% endif %}{% endfor %}
-</section>
+
 {% endblock %}

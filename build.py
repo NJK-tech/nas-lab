@@ -15,7 +15,7 @@ from markupsafe import Markup, escape
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "_site"
-PAGES = ["index", "people", "research", "publications", "news", "gallery", "contact"]
+PAGES = ["index", "people", "research", "funding", "publications", "news", "gallery", "contact"]
 
 PI_NAMES = re.compile(
     r"(J\. ?K\. Park\*?|Jong Kyung Park\*?|Jongkyung Park\*?|J\. k\. Park\*?|박종경)"
@@ -48,6 +48,7 @@ def main():
     people = load("people")
     ctx = dict(
         lab=lab,
+        today_ym=datetime.date.today().strftime("%Y.%m"),
         members=people.get("members", []),
         alumni=people.get("alumni", []),
         news=sorted(load("news"), key=lambda n: str(n["date"]), reverse=True),
@@ -65,6 +66,7 @@ def main():
         shutil.rmtree(OUT)
     OUT.mkdir()
     shutil.copytree(ROOT / "assets", OUT / "assets")
+    shutil.copy(ROOT / "templates" / "art" / "logo.svg", OUT / "assets" / "img" / "logo.svg")
     for extra in ["CNAME"]:
         if (ROOT / extra).exists():
             shutil.copy(ROOT / extra, OUT / extra)

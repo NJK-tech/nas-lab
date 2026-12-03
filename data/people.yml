@@ -13,13 +13,12 @@ members:
   - {name: Donghee Lee, degree: ms, since: "2026.03", major: Semiconductor Engineering}
   - {name: Seokhun Kang, degree: ms, since: "2026.03", major: Semiconductor Engineering}
   - {name: Geum-tae Lee, degree: ms, since: "2026.03", major: Semiconductor Engineering}
-  - {name: Euntaek Lim, degree: bsms, major: Mechanical System Design Engineering}
-  - {name: Jonnki Lee, degree: bsms, major: Electrical Engineering}
-  - {name: Narim Kim, degree: ug, major: Chemical and Biomolecular Engineering}
-  - {name: Siheon Kim, degree: ug, major: Electrical and Information Engineering}
-  - {name: Jeonghoon Moon, degree: ug, major: Electrical and Information Engineering}
-  - {name: Seungho Lee, degree: ug, major: Electrical Engineering}
-  - {name: Donghwan Shin, degree: ug, major: Electrical Engineering}
+  - {name: Mingyu Kim, degree: ms, since: "2026.09", major: Semiconductor Engineering}
+  - {name: Seongjun Oh, degree: ms, since: "2027.03", major: Semiconductor Engineering}
+  - {name: Yegyeong Lim, degree: ms, since: "2027.03", major: Semiconductor Engineering}
+  - {name: Taehwan Kim, degree: ug, since: "2026.03", major: Semiconductor Engineering}
+  - {name: Jaehyun Kim, degree: ug, since: "2026.03", major: Semiconductor Engineering}
+  - {name: Taehyun Lim, degree: ug, since: "2026.03", major: Semiconductor Engineering}
 
 alumni:
   - {name: Sang Woo Park, degree: ms, major: Semiconductor Engineering, now: Micron}
@@ -42,3 +41,10 @@ alumni:
   - {name: Ye Won Jeong, degree: bs, major: Semiconductor Engineering}
   - {name: Yewon Lee, degree: bs, major: Electrical Engineering}
   - {name: Jaebeom Yim, degree: bs, major: Mechanical and Automotive Engineering, now: LG Energy Solution}
+  - {name: Euntaek Lim, degree: ug, major: Mechanical System Design Engineering}
+  - {name: Jonnki Lee, degree: ug, major: Electrical Engineering}
+  - {name: Narim Kim, degree: ug, major: Chemical and Biomolecular Engineering}
+  - {name: Siheon Kim, degree: ug, major: Electrical and Information Engineering}
+  - {name: Jeonghoon Moon, degree: ug, major: Electrical and Information Engineering}
+  - {name: Seungho Lee, degree: ug, major: Electrical Engineering}
+  - {name: Donghwan Shin, degree: ug, major: Electrical Engineering}

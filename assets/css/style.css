@@ -96,7 +96,7 @@ table.alumni{width:100%;border-collapse:collapse;font-size:.92rem;background:#ff
 
 /* research */
 .research-block{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;border-top:1px solid var(--line)}
-.research-block figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px}
+
 .ticks{padding-left:0;list-style:none}
 .ticks li{padding-left:22px;position:relative;margin:8px 0}
 .ticks li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:2px;background:var(--copper)}
@@ -184,3 +184,8 @@ ol.patents .pub{border-top:1px solid var(--line);padding:14px 0}
 .fund-period{font-variant-numeric:tabular-nums;font-weight:600;color:var(--deep);white-space:nowrap}
 .fund-list small{display:block;color:var(--mute);font-size:.88rem;margin-top:2px}
 @media (max-width:600px){.fund-list li{grid-template-columns:1fr;gap:2px}}
+
+.logo-mark{width:34px;height:34px;flex:none}
+.card-art{margin:-12px -12px 8px;background:linear-gradient(180deg,#f4f8fa,#fff);border-radius:8px}
+.card-art svg,.research-art svg{display:block;width:100%;height:auto}
+.research-art{margin:0;background:linear-gradient(180deg,#f4f8fa,#fff);border:1px solid var(--line);border-radius:var(--r);padding:8px}

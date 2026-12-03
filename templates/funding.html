@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Funding{% endblock %}
+{% block content %}
+<section class="page-head wrap"><p class="eyebrow">Funding</p><h1>Research funding</h1><p class="lede">Our research is supported by government programs, industry partners and SeoulTech. Industry project titles are shown in general terms.</p></section>
+<section class="wrap section funding">
+  {% for label, rows in [("Current and upcoming", funding_current), ("Completed", funding_past), ("Education programs", education)] %}{% if rows %}
+  <h3 class="group-title">{{ label }} <span>{{ rows | length }}</span></h3>
+  <ul class="fund-list">
+    {% for f in rows %}<li><span class="fund-period">{{ f.start.strftime("%Y.%m") }} – {{ f.end.strftime("%Y.%m") }}</span><div><b>{{ f.title }}</b><small>{{ f.sponsor }}</small></div></li>{% endfor %}
+  </ul>
+  {% endif %}{% endfor %}
+</section>
+{% endblock %}

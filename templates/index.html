@@ -58,6 +58,7 @@
   <div class="cards three">
     {% for r in lab.research %}
     <a class="card research-card" href="research.html#{{ r.id }}">
+      <div class="card-art">{% include "art/" ~ r.art ~ ".svg" %}</div>
       <h3>{{ r.title }}</h3>
       <p class="card-sub">{{ r.subtitle }}</p>
       <p>{{ r.summary }}</p>

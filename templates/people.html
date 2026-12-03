@@ -35,7 +35,7 @@
       {% if m.photo %}<img class="avatar photo" src="{{ m.photo }}" alt="{{ m.name }}">{% else %}<div class="avatar" aria-hidden="true">{{ m.name.split()[0][0] }}{{ m.name.split()[-1][0] }}</div>{% endif %}
       <div>
         <b>{{ m.name }}</b>
-        <small>{{ m.major }}{% if m.since %} · since {{ m.since }}{% endif %}</small>
+        <small>{{ m.major }}{% if m.since %} · {{ "joining" if m.since > today_ym else "since" }} {{ m.since }}{% endif %}</small>
       </div>
     </div>
     {% endfor %}

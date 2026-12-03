@@ -41,25 +41,27 @@ professor:
 
 research:
   - id: memory
+    art: memory
     title: Memory Devices
-    subtitle: 3D NAND Flash
-    image: assets/img/site/a04456fc3ecd.png
-    summary: Device physics, modeling and design-technology co-optimization for highly stacked 3D NAND flash.
+    subtitle: Device Fabrication and 3D NAND Flash
+    summary: Fabrication, process integration and modeling of next-generation 3D NAND flash devices.
     description: >-
-      We study the device physics that limits highly stacked 3D NAND flash, from cell-to-cell
-      (Z-) interference and bitline coupling to program speed, retention and cycling reliability,
-      and turn it into compact and statistical models that predict threshold-voltage distributions.
-      Combining TCAD simulation with machine-learning surrogate models, we carry out
-      design-technology co-optimization (DTCO) before silicon, grounded in years of industrial
-      NAND development experience. On this basis we propose new cell structures and operating
-      schemes, such as backside channel engineering, horizontal-channel flash for write-intensive
-      AI workloads and asymmetric program-pass biasing.
-    keywords: [3D NAND, Z-interference, ISPP, Compact modeling, DTCO, TCAD, Machine learning]
+      We build and measure memory devices ourselves: ultrathin poly-Si and oxide-semiconductor
+      (IGZO) channel transistors, charge-trap gate stacks and high-k blocking layers are fabricated
+      through deposition, annealing and patterning processes, so that students gain hands-on
+      experience in device fabrication and process integration, the skills most sought after in
+      memory process and device engineering. We link these experiments to the device physics of
+      highly stacked 3D NAND, from cell-to-cell (Z-) interference and program speed to retention
+      and cycling reliability, through TCAD, compact and statistical models and machine-learning
+      surrogates for design-technology co-optimization (DTCO), grounded in years of industrial NAND
+      development experience. On this basis we propose new cell structures and operating schemes,
+      such as backside channel engineering and horizontal-channel flash for write-intensive AI workloads.
+    keywords: [Device fabrication, Process integration, 3D NAND, Thin-film transistors, Reliability, TCAD, DTCO, Machine learning]
   - id: integration
+    art: bonding
     title: 3D Heterogeneous Integration
     subtitle: Cu Hybrid Bonding
-    image: assets/img/site/d3cabc0af48b.png
-    summary: Low-temperature Cu/dielectric hybrid bonding for chiplet and high-bandwidth memory stacking.
+    summary: Low-temperature Cu/dielectric hybrid bonding processes for chiplet and high-bandwidth memory stacking.
     description: >-
       We develop low-temperature Cu/dielectric hybrid bonding processes for chiplet and
       high-bandwidth memory stacking, including metal passivation layers (Ru, Pt) that protect
@@ -70,9 +72,9 @@ research:
       validated both electrically and mechanically.
     keywords: [Hybrid bonding, Cu-Cu bonding, Metal passivation, SiCN, Polymer bonding, Contact resistance]
   - id: neuromorphic
+    art: ferroelectric
     title: Ferroelectric and Emerging Devices
     subtitle: Devices for AI Hardware
-    image: assets/img/site/0095d611b7cc.png
     summary: Ferroelectric and reconfigurable devices that bring memory and logic closer for AI computing.
     description: >-
       We explore ferroelectric field-effect transistors and backside ferroelectric structures as
