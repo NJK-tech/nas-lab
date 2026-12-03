@@ -32,7 +32,7 @@ def main():
             if url not in done:
                 data, ctype = fetch(url)
                 name = hashlib.sha1(url.encode()).hexdigest()[:12] + ext_for(url, ctype)
-                sub = "gallery" if yml.stem == "gallery" else "site"
+                sub = {"gallery": "gallery", "people": "people"}.get(yml.stem, "site")
                 out = ROOT / "assets" / "img" / sub / name
                 out.parent.mkdir(parents=True, exist_ok=True)
                 out.write_bytes(data)

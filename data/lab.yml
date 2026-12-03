@@ -42,6 +42,7 @@ professor:
 research:
   - id: memory
     art: memory
+    image: assets/img/site/a04456fc3ecd.png
     title: Memory Devices
     subtitle: Device Fabrication and 3D NAND Flash
     summary: Fabrication, process integration and modeling of next-generation 3D NAND flash devices.
@@ -59,6 +60,7 @@ research:
     keywords: [Device fabrication, Process integration, 3D NAND, Thin-film transistors, Reliability, TCAD, DTCO, Machine learning]
   - id: integration
     art: bonding
+    image: assets/img/site/d3cabc0af48b.png
     title: 3D Heterogeneous Integration
     subtitle: Cu Hybrid Bonding
     summary: Low-temperature Cu/dielectric hybrid bonding processes for chiplet and high-bandwidth memory stacking.
@@ -73,6 +75,7 @@ research:
     keywords: [Hybrid bonding, Cu-Cu bonding, Metal passivation, SiCN, Polymer bonding, Contact resistance]
   - id: neuromorphic
     art: ferroelectric
+    image: assets/img/site/0095d611b7cc.png
     title: Ferroelectric and Emerging Devices
     subtitle: Devices for AI Hardware
     summary: Ferroelectric and reconfigurable devices that bring memory and logic closer for AI computing.

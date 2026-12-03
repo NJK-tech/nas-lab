@@ -3,16 +3,15 @@
 # 사진: assets/img/people/ 에 파일을 넣고 photo: assets/img/people/파일명.jpg 를 적습니다. 없으면 이니셜이 표시됩니다.
 # 외부 공개를 원하지 않는 구성원은 목록에 넣지 않습니다.
 members:
-  - {name: Hyun Seo Yoon, degree: phd, since: "2024.03", major: Semiconductor Engineering}
+  - {name: Hyun Seo Yoon, degree: phd, since: "2024.03", major: Semiconductor Engineering, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/202407111654025d6b16d8-f28e-4bd9-8db6-1b64c603c3f3.jpg"}
   - {name: Tony Ahn, degree: phd, since: "2025.09", major: Semiconductor Engineering}
-  - {name: Kyung Min Shin, degree: ms, since: "2024.09", major: Semiconductor Engineering}
-  - {name: Taehun Jeon, degree: ms, since: "2025.09", major: Semiconductor Engineering}
-  - {name: Seah Min, degree: ms, since: "2026.03", major: Semiconductor Engineering}
-  - {name: Hyeonjae Jeon, degree: ms, since: "2026.03", major: Semiconductor Engineering}
-  - {name: Seongyong Cho, degree: ms, since: "2026.03", major: Semiconductor Engineering}
-  - {name: Donghee Lee, degree: ms, since: "2026.03", major: Semiconductor Engineering}
-  - {name: Seokhun Kang, degree: ms, since: "2026.03", major: Semiconductor Engineering}
-  - {name: Geum-tae Lee, degree: ms, since: "2026.03", major: Semiconductor Engineering}
+  - {name: Taehun Jeon, degree: ms, since: "2025.09", major: Semiconductor Engineering, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/upload/20000000311/2025020216264989e769c1-57ed-4742-b7ba-09c81fbc49fc.jpg"}
+  - {name: Seah Min, degree: ms, since: "2026.03", major: Semiconductor Engineering, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/upload/20000000311/202502021628346c13f5c4-dfd7-431e-ac64-2b01f2e14945.jpg"}
+  - {name: Hyeonjae Jeon, degree: ms, since: "2026.03", major: Semiconductor Engineering, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/upload/20000000311/202509121402315b163fd4-70f2-441d-9d77-e9905a999ed8.png"}
+  - {name: Seongyong Cho, degree: ms, since: "2026.03", major: Semiconductor Engineering, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/20260114173351b3120656-423b-40ba-bbef-4e970f138bba.jpg"}
+  - {name: Donghee Lee, degree: ms, since: "2026.03", major: Semiconductor Engineering, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/202601141818355bb4455c-770e-4579-a01d-f3217a4766fe.jpg"}
+  - {name: Seokhun Kang, degree: ms, since: "2026.03", major: Semiconductor Engineering, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/20260114182016cda902ba-22fa-4c70-ac1f-c651285f1588.jpg"}
+  - {name: Geum-tae Lee, degree: ms, since: "2026.03", major: Semiconductor Engineering, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/202603051342576e5557ca-7a29-4877-a2d1-cd7a21cff81a.jpg"}
   - {name: Mingyu Kim, degree: ms, since: "2026.09", major: Semiconductor Engineering}
   - {name: Seongjun Oh, degree: ms, since: "2027.03", major: Semiconductor Engineering}
   - {name: Yegyeong Lim, degree: ms, since: "2027.03", major: Semiconductor Engineering}
@@ -21,30 +20,31 @@ members:
   - {name: Taehyun Lim, degree: ug, since: "2026.03", major: Semiconductor Engineering}
 
 alumni:
-  - {name: Sang Woo Park, degree: ms, major: Semiconductor Engineering, now: Micron}
-  - {name: Yeonju Kim, degree: ms, major: Semiconductor Engineering, now: Micron}
-  - {name: Min Seong Jeong, degree: ms, major: Semiconductor Engineering, now: imec}
-  - {name: Ji Hun Kim, degree: ms, major: Semiconductor Engineering, now: Lam Research}
-  - {name: Ye Eun Kim, degree: ms, major: Semiconductor Engineering, now: "Inter-university Semiconductor Research Center, Seoul National University"}
-  - {name: Insu Sohn, degree: bs, major: Electrical Engineering, now: SK hynix}
-  - {name: Jae-Kyung Kim, degree: bs, major: Chemical and Biomolecular Engineering, now: SK hynix}
-  - {name: Sung-Mo Chai, degree: bs, major: Chemical and Biomolecular Engineering, now: Samsung Electronics}
-  - {name: Dong-Yeop Lee, degree: bs, major: Electronic Engineering, now: LG Uplus}
-  - {name: Dong-Ho Kim, degree: bs, major: Electronic Engineering, now: Korea Institute of Science and Technology (KIST)}
-  - {name: Chan-Ho Hwang, degree: bs, major: Chemical and Biomolecular Engineering, now: Korea Institute of Science and Technology (KIST)}
-  - {name: Jin-Kyung Hwang, degree: bs, major: Electronic Engineering, now: Seoul National University}
-  - {name: Joo Hyun Kim, degree: bs, major: Mechanical Engineering, now: Samsung Electronics}
-  - {name: Hee Young Bae, degree: bs, major: Electronic Engineering, now: DISCO Corporation}
-  - {name: Seon Woo Kim, degree: bs, major: Mechanical Engineering, now: Amkor Technology}
-  - {name: Yu Jin Choi, degree: bs, major: Electrical Engineering, now: SK hynix}
-  - {name: Min Eui Kim, degree: bs, major: Electrical Engineering, now: Samsung Electronics}
-  - {name: Ye Won Jeong, degree: bs, major: Semiconductor Engineering}
-  - {name: Yewon Lee, degree: bs, major: Electrical Engineering}
-  - {name: Jaebeom Yim, degree: bs, major: Mechanical and Automotive Engineering, now: LG Energy Solution}
-  - {name: Euntaek Lim, degree: ug, major: Mechanical System Design Engineering}
-  - {name: Jonnki Lee, degree: ug, major: Electrical Engineering}
-  - {name: Narim Kim, degree: ug, major: Chemical and Biomolecular Engineering}
-  - {name: Siheon Kim, degree: ug, major: Electrical and Information Engineering}
-  - {name: Jeonghoon Moon, degree: ug, major: Electrical and Information Engineering}
-  - {name: Seungho Lee, degree: ug, major: Electrical Engineering}
-  - {name: Donghwan Shin, degree: ug, major: Electrical Engineering}
+  - {name: Sang Woo Park, degree: ms, major: Semiconductor Engineering, now: Micron, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20231221133137be931877-3abe-4f5a-be7f-2a3420c996fb.png"}
+  - {name: Yeonju Kim, degree: ms, major: Semiconductor Engineering, now: Micron, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/202312211331423d653d5d-8d60-481d-8b03-1b0bd65d2623.png"}
+  - {name: Min Seong Jeong, degree: ms, major: Semiconductor Engineering, now: imec, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20231221133132b3cd00be-1dae-4cb5-aae1-cf780e53db96.jpg"}
+  - {name: Ji Hun Kim, degree: ms, major: Semiconductor Engineering, now: Lam Research, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/upload/20000000311/202502021637447a24722d-c317-4d1e-b3b7-802feb35c78a.jpg"}
+  - {name: Ye Eun Kim, degree: ms, major: Semiconductor Engineering, now: "Inter-university Semiconductor Research Center, Seoul National University", photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/202601151401440e131c3a-26a5-4dca-b660-9c0901851a36.jpg"}
+  - {name: Kyung Min Shin, degree: ms, major: Semiconductor Engineering, now: "Inter-university Semiconductor Research Center, Seoul National University", photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20231221134948e6d846a3-b9ae-4b5d-b57a-e5cdc2edc153.jpg"}
+  - {name: Insu Sohn, degree: bs, major: Electrical Engineering, now: SK hynix, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/202509121416309b0168ce-18e4-44a3-8a4b-9325f5c7c7e2.jpg"}
+  - {name: Jae-Kyung Kim, degree: bs, major: Chemical and Biomolecular Engineering, now: SK hynix, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/202307061518183d9d4ef8-3052-4358-9d06-5834682d8f9e.png"}
+  - {name: Sung-Mo Chai, degree: bs, major: Chemical and Biomolecular Engineering, now: Samsung Electronics, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20230706151826c9a6fc68-df89-4ef9-ac1d-cea2e0c23328.png"}
+  - {name: Dong-Yeop Lee, degree: bs, major: Electronic Engineering, now: LG Uplus, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/202312201456469cab564a-f82c-4121-8a60-9e20e408f071.jpg"}
+  - {name: Dong-Ho Kim, degree: bs, major: Electronic Engineering, now: Korea Institute of Science and Technology (KIST), photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20231220145631bfc23bb6-d2bf-4397-93f7-b87ac10cab0e.jpg"}
+  - {name: Chan-Ho Hwang, degree: bs, major: Chemical and Biomolecular Engineering, now: Korea Institute of Science and Technology (KIST), photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/2023091500264055949dc0-99b5-4411-af34-661b004ac45c.jpg"}
+  - {name: Jin-Kyung Hwang, degree: bs, major: Electronic Engineering, now: Seoul National University, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20230915002737ce709aa1-7c6d-46ba-bc3b-a2de6fe16b81.jpg"}
+  - {name: Joo Hyun Kim, degree: bs, major: Mechanical Engineering, now: Samsung Electronics, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/20240711165026d75df2f6-5a53-4d94-bbb8-4e0f1ee6f3a9.jpg"}
+  - {name: Hee Young Bae, degree: bs, major: Electronic Engineering, now: DISCO Corporation, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/202407111651484a769333-f3ea-4a2c-9d18-10ad476693b9.png"}
+  - {name: Seon Woo Kim, degree: bs, major: Mechanical Engineering, now: Amkor Technology, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/202312211348189ce99bf3-a4b1-4918-b4bb-410b158f0d48.jpg"}
+  - {name: Yu Jin Choi, degree: bs, major: Electrical Engineering, now: SK hynix, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/2023122113494409cbe20d-52aa-4c6b-99b1-e08943041cf9.jpg"}
+  - {name: Min Eui Kim, degree: bs, major: Electrical Engineering, now: Samsung Electronics, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/202402261545290f52866f-f291-4114-b849-41bfd7b003f9.jpg"}
+  - {name: Ye Won Jeong, degree: bs, major: Semiconductor Engineering, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20231221134809e7c8dace-5c7f-49a1-9f1e-e539ee5a782e.jpg"}
+  - {name: Yewon Lee, degree: bs, major: Electrical Engineering, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/20240711164658703fe9c9-f98f-4542-b9f0-37d54cc3284b.jpg"}
+  - {name: Jaebeom Yim, degree: bs, major: Mechanical and Automotive Engineering, now: LG Energy Solution, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/20250912142337b5971de5-f1c6-4a7e-8ea8-f1ded0565ebd.jpg"}
+  - {name: Euntaek Lim, degree: ug, major: Mechanical System Design Engineering, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/20250912142646a8ad6db5-fb7b-479f-b858-ac85af4599ef.jpg"}
+  - {name: Jonnki Lee, degree: ug, major: Electrical Engineering, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/20260114181720a743c3ce-7f31-4557-a8cc-fea4c4431930.jpg"}
+  - {name: Narim Kim, degree: ug, major: Chemical and Biomolecular Engineering, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/202509121418247c5e4bef-910f-493d-92aa-6cb6231da661.jpg"}
+  - {name: Siheon Kim, degree: ug, major: Electrical and Information Engineering, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/2025091214195922581877-e48f-4e9a-a164-cbd94125c8e1.jpg"}
+  - {name: Jeonghoon Moon, degree: ug, major: Electrical and Information Engineering, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/20250912142100471220c4-027b-4593-988c-b57e1b6897cc.jpg"}
+  - {name: Seungho Lee, degree: ug, major: Electrical Engineering, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/202509121422105b22e760-1727-46ce-95e5-b4aac8e22896.jpg"}
+  - {name: Donghwan Shin, degree: ug, major: Electrical Engineering, photo: "https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/202509121424382df7bb55-8a97-468a-afe8-eac2bb184347.jpg"}

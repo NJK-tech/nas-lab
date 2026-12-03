@@ -10,7 +10,7 @@
     <p class="research-desc">{{ r.description }}</p>
     <ul class="keywords">{% for k in r.keywords %}<li>{{ k }}</li>{% endfor %}</ul>
   </div>
-  <figure class="research-art">{% include "art/" ~ r.art ~ ".svg" %}</figure>
+  <figure class="research-figure"><img src="{{ r.image }}" alt="{{ r.title }}" loading="lazy"></figure>
 </section>
 {% endfor %}
 

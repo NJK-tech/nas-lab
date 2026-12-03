@@ -86,8 +86,9 @@ h3{font-size:1.15rem}
 .cv li span{display:block;font:.78rem var(--mono);color:var(--copper)}
 .group-title{margin-top:32px;font-size:1.05rem}
 .group-title span{font:.8rem var(--mono);color:var(--mute);margin-left:6px}
-.people-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
-.person{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px}
+.people-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.person{display:flex;gap:18px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px}
+.person b{font-size:1.08rem}
 .person small{display:block;color:var(--mute);font-size:.8rem;line-height:1.4}
 .avatar{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--paper);font:500 .85rem var(--mono)}
 table.alumni{width:100%;border-collapse:collapse;font-size:.92rem;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
@@ -189,3 +190,15 @@ ol.patents .pub{border-top:1px solid var(--line);padding:14px 0}
 .card-art{margin:-12px -12px 8px;background:linear-gradient(180deg,#f4f8fa,#fff);border-radius:8px}
 .card-art svg,.research-art svg{display:block;width:100%;height:auto}
 .research-art{margin:0;background:linear-gradient(180deg,#f4f8fa,#fff);border:1px solid var(--line);border-radius:var(--r);padding:8px}
+
+.research-figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.portrait{flex:none;width:96px;height:120px;border-radius:8px;object-fit:cover;object-position:50% 20%;background:var(--paper-2)}
+.portrait.empty{display:grid;place-items:center;color:var(--deep);font:600 1.4rem var(--serif)}
+.alumni-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.alum{display:flex;gap:14px;align-items:center;padding:12px;background:#fff;border:1px solid var(--line);border-radius:var(--r)}
+.alum img,.alum-empty{flex:none;width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 25%;background:var(--paper-2)}
+.alum-empty{display:grid;place-items:center;font:600 .9rem var(--sans);color:var(--deep)}
+.alum b{display:block;font-size:.98rem}
+.alum small{display:block;color:var(--mute);font-size:.8rem;line-height:1.35}
+.alum-now{display:inline-block;margin-top:4px;font-size:.8rem;font-weight:600;color:var(--deep)}
+@media (max-width:700px){.people-grid{grid-template-columns:1fr}.portrait{width:80px;height:100px}}
