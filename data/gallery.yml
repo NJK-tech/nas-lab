@@ -1,5 +1,5 @@
 # 갤러리 앨범. 최신이 위로.
-# 현재 사진 주소는 학교 사이트 원본 — 도메인 전환 전에 assets/img/gallery/ 로 옮겨야 함
+# 사진은 assets/img/gallery/ 에 저장 (2026-12-03 학교 사이트에서 이전 완료)
 - id: graduation-2026-03
   date: '2026-03-03'
   title: Congratulations to Min Seong Jeong and Ye Eun Kim on their M.S. graduation
@@ -62,7 +62,6 @@
   title: Teachers' Day 2024
   images:
   - assets/img/gallery/1b7ada8bb1d2.jpg
-  - assets/img/gallery/9dc5312d1187.jpg
 - id: spring-outing-2024
   date: '2024-04-18'
   title: NAS Lab spring outing 2024
