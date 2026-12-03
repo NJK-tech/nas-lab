@@ -1,5 +1,5 @@
 # 구성원 — 과정(degree): phd | ms | bsms | ug
-# 졸업하면 members 에서 지우고 alumni 에 추가합니다.
+# 졸업하면 members 에서 지우고 alumni 에 추가합니다. graduated: "YYYY.MM" 에 졸업(또는 연구실 활동 종료) 연월
 # 사진: assets/img/people/ 에 파일을 넣고 photo: assets/img/people/파일명.jpg 를 적습니다. 없으면 이니셜이 표시됩니다.
 # 외부 공개를 원하지 않는 구성원은 목록에 넣지 않습니다.
 members:
@@ -20,11 +20,11 @@ members:
   - {name: Taehyun Lim, degree: ug, since: "2026.03", major: Semiconductor Engineering, photo: assets/img/people/taehyun-lim.jpg}
 
 alumni:
-  - {name: Sang Woo Park, degree: ms, major: Semiconductor Engineering, now: Micron, photo: "assets/img/people/436039adf843.jpg"}
-  - {name: Yeonju Kim, degree: ms, major: Semiconductor Engineering, now: Micron, photo: "assets/img/people/8d6b9b13f46c.jpg"}
-  - {name: Min Seong Jeong, degree: ms, major: Semiconductor Engineering, now: imec, photo: "assets/img/people/eb8d9b6b1e21.jpg"}
+  - {name: Sang Woo Park, graduated: "2025.02", degree: ms, major: Semiconductor Engineering, now: Micron, photo: "assets/img/people/436039adf843.jpg"}
+  - {name: Yeonju Kim, graduated: "2026.02", degree: ms, major: Semiconductor Engineering, now: Micron, photo: "assets/img/people/8d6b9b13f46c.jpg"}
+  - {name: Min Seong Jeong, graduated: "2026.02", degree: ms, major: Semiconductor Engineering, now: imec, photo: "assets/img/people/eb8d9b6b1e21.jpg"}
   - {name: Ji Hun Kim, degree: ms, major: Semiconductor Engineering, now: Lam Research, photo: "assets/img/people/525d67ecdb2a.jpg"}
-  - {name: Ye Eun Kim, degree: ms, major: Semiconductor Engineering, now: "Inter-university Semiconductor Research Center, Seoul National University", photo: "assets/img/people/1bcb311c2e1b.jpg"}
+  - {name: Ye Eun Kim, graduated: "2026.02", degree: ms, major: Semiconductor Engineering, now: "Inter-university Semiconductor Research Center, Seoul National University", photo: "assets/img/people/1bcb311c2e1b.jpg"}
   - {name: Kyung Min Shin, degree: ms, major: Semiconductor Engineering, now: "Inter-university Semiconductor Research Center, Seoul National University", photo: "assets/img/people/84ffdec350cc.jpg"}
   - {name: Insu Sohn, degree: bs, major: Electrical Engineering, now: SK hynix, photo: "assets/img/people/6de88cdff3d3.jpg"}
   - {name: Jae-Kyung Kim, degree: bs, major: Chemical and Biomolecular Engineering, now: SK hynix, photo: "assets/img/people/6b5e39f713a0.jpg"}

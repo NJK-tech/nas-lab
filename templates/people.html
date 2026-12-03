@@ -50,7 +50,7 @@
     {% for a in alumni %}
     <div class="alum">
       {% if a.photo %}<img src="{{ a.photo }}" alt="{{ a.name }}" loading="lazy">{% else %}<div class="alum-empty" aria-hidden="true">{{ a.name.split()[0][0] }}{{ a.name.split()[-1][0] }}</div>{% endif %}
-      <div><b>{{ a.name }}</b><small>{{ "M.S." if a.degree == "ms" else ("Ph.D." if a.degree == "phd" else "Undergraduate researcher") }} · {{ a.major }}</small>{% if a.now %}<span class="alum-now">{{ a.now }}</span>{% endif %}</div>
+      <div><b>{{ a.name }}</b><small>{{ "M.S." if a.degree == "ms" else ("Ph.D." if a.degree == "phd" else "Undergraduate researcher") }}{% if a.graduated %} ({{ a.graduated }}){% endif %} · {{ a.major }}</small>{% if a.now %}<span class="alum-now">{{ a.now }}</span>{% endif %}</div>
     </div>
     {% endfor %}
   </div>
