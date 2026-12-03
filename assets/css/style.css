@@ -152,7 +152,7 @@ ol.patents .pub{border-top:1px solid var(--line);padding:14px 0}
 .pi-photo.missing{display:grid;place-items:center;font:600 3rem var(--serif);color:var(--deep)}
 @media (prefers-reduced-motion:reduce){.card{transition:none}html{scroll-behavior:auto}}
 .hero-inner{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:40px;align-items:center}
-.hero-art{width:100%;max-width:460px;justify-self:end;filter:drop-shadow(0 20px 30px rgba(0,0,0,.18))}
+.hero-art{width:100%;max-width:540px;justify-self:end;filter:drop-shadow(0 20px 30px rgba(0,0,0,.18))}
 .stats{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media (max-width:860px){.hero-inner{grid-template-columns:1fr}.hero-art{max-width:320px;justify-self:center;order:-1}.hero{padding-top:48px}}
 

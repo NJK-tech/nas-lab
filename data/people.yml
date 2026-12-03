@@ -7,7 +7,7 @@ members:
   - {name: Tony Ahn, degree: phd, since: "2025.09", major: Semiconductor Engineering}
   - {name: Taehun Jeon, degree: ms, since: "2025.09", major: Semiconductor Engineering, photo: "assets/img/people/13966eda262b.jpg"}
   - {name: Seah Min, degree: ms, since: "2026.03", major: Semiconductor Engineering, photo: "assets/img/people/2590ecbf62b3.jpg"}
-  - {name: Hyeonjae Jeon, degree: ms, since: "2026.03", major: Semiconductor Engineering, photo: "assets/img/people/c1b22cc81697.png"}
+  - {name: Hyeonjae Jeon, degree: ms, since: "2026.03", major: Semiconductor Engineering, photo: "assets/img/people/c1b22cc81697.jpg"}
   - {name: Seongyong Cho, degree: ms, since: "2026.03", major: Semiconductor Engineering, photo: "assets/img/people/2cf391375d32.jpg"}
   - {name: Donghee Lee, degree: ms, since: "2026.03", major: Semiconductor Engineering, photo: "assets/img/people/7a22bd751173.jpg"}
   - {name: Seokhun Kang, degree: ms, since: "2026.03", major: Semiconductor Engineering, photo: "assets/img/people/6e98067ba3cb.jpg"}
@@ -20,21 +20,21 @@ members:
   - {name: Taehyun Lim, degree: ug, since: "2026.03", major: Semiconductor Engineering}
 
 alumni:
-  - {name: Sang Woo Park, degree: ms, major: Semiconductor Engineering, now: Micron, photo: "assets/img/people/436039adf843.png"}
-  - {name: Yeonju Kim, degree: ms, major: Semiconductor Engineering, now: Micron, photo: "assets/img/people/8d6b9b13f46c.png"}
+  - {name: Sang Woo Park, degree: ms, major: Semiconductor Engineering, now: Micron, photo: "assets/img/people/436039adf843.jpg"}
+  - {name: Yeonju Kim, degree: ms, major: Semiconductor Engineering, now: Micron, photo: "assets/img/people/8d6b9b13f46c.jpg"}
   - {name: Min Seong Jeong, degree: ms, major: Semiconductor Engineering, now: imec, photo: "assets/img/people/eb8d9b6b1e21.jpg"}
   - {name: Ji Hun Kim, degree: ms, major: Semiconductor Engineering, now: Lam Research, photo: "assets/img/people/525d67ecdb2a.jpg"}
   - {name: Ye Eun Kim, degree: ms, major: Semiconductor Engineering, now: "Inter-university Semiconductor Research Center, Seoul National University", photo: "assets/img/people/1bcb311c2e1b.jpg"}
   - {name: Kyung Min Shin, degree: ms, major: Semiconductor Engineering, now: "Inter-university Semiconductor Research Center, Seoul National University", photo: "assets/img/people/84ffdec350cc.jpg"}
   - {name: Insu Sohn, degree: bs, major: Electrical Engineering, now: SK hynix, photo: "assets/img/people/6de88cdff3d3.jpg"}
-  - {name: Jae-Kyung Kim, degree: bs, major: Chemical and Biomolecular Engineering, now: SK hynix, photo: "assets/img/people/6b5e39f713a0.png"}
-  - {name: Sung-Mo Chai, degree: bs, major: Chemical and Biomolecular Engineering, now: Samsung Electronics, photo: "assets/img/people/164b51d1e55b.png"}
+  - {name: Jae-Kyung Kim, degree: bs, major: Chemical and Biomolecular Engineering, now: SK hynix, photo: "assets/img/people/6b5e39f713a0.jpg"}
+  - {name: Sung-Mo Chai, degree: bs, major: Chemical and Biomolecular Engineering, now: Samsung Electronics, photo: "assets/img/people/164b51d1e55b.jpg"}
   - {name: Dong-Yeop Lee, degree: bs, major: Electronic Engineering, now: LG Uplus, photo: "assets/img/people/82ff6534d549.jpg"}
   - {name: Dong-Ho Kim, degree: bs, major: Electronic Engineering, now: Korea Institute of Science and Technology (KIST), photo: "assets/img/people/84763288eeb9.jpg"}
   - {name: Chan-Ho Hwang, degree: bs, major: Chemical and Biomolecular Engineering, now: Korea Institute of Science and Technology (KIST), photo: "assets/img/people/d6c48d342357.jpg"}
   - {name: Jin-Kyung Hwang, degree: bs, major: Electronic Engineering, now: Seoul National University, photo: "assets/img/people/abd313cb1fd5.jpg"}
   - {name: Joo Hyun Kim, degree: bs, major: Mechanical Engineering, now: Samsung Electronics, photo: "assets/img/people/450b7c0af83e.jpg"}
-  - {name: Hee Young Bae, degree: bs, major: Electronic Engineering, now: DISCO Corporation, photo: "assets/img/people/eb99b4b6b053.png"}
+  - {name: Hee Young Bae, degree: bs, major: Electronic Engineering, now: DISCO Corporation, photo: "assets/img/people/eb99b4b6b053.jpg"}
   - {name: Seon Woo Kim, degree: bs, major: Mechanical Engineering, now: Amkor Technology, photo: "assets/img/people/76977252474f.jpg"}
   - {name: Yu Jin Choi, degree: bs, major: Electrical Engineering, now: SK hynix, photo: "assets/img/people/c433f816a2ee.jpg"}
   - {name: Min Eui Kim, degree: bs, major: Electrical Engineering, now: Samsung Electronics, photo: "assets/img/people/356c09d30534.jpg"}
