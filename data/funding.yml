@@ -1,0 +1,62 @@
+# 연구과제. 최신이 위로. 원본(국문 과제명·예산 등)은 프로젝트 문서 '연구과제 기록'에 보관.
+# 산학과제는 과제명을 일반화해 표기 (협력사 기술 내용 비공개)
+# type: education 은 인력양성사업 (Education Programs 로 따로 표시)
+# end 가 지나면 자동으로 Completed 로 분류됨
+- title: Mechanical Reliability Modeling of Hybrid-Bonded Semiconductor Packages
+  sponsor: Samsung Electronics
+  start: 2026-10-01
+  end: 2029-09-30
+- title: Quantitative Grain-Boundary Diffusion Modeling of Dual-Layer Passivation for Low-Temperature Die-to-Wafer Cu Hybrid Bonding
+  sponsor: SeoulTech Research Program
+  start: 2026-06-01
+  end: 2027-02-28
+- title: Next-Generation 3D NAND Cell Operation and Array-Level Simulation
+  sponsor: SK hynix
+  start: 2026-03-01
+  end: 2029-02-28
+- title: Simulation-Based Study of Resist Patterning in Lithography
+  sponsor: Samsung Electronics
+  start: 2025-09-01
+  end: 2027-08-31
+- title: Ultra-High-Density Hybrid Bonding 3D Stacking and High-Resolution Inspection Technology
+  sponsor: Ministry of Science and ICT (MSIT)
+  start: 2025-07-01
+  end: 2028-12-31
+- title: Industry-Linked Convergence Talent Program for Advanced Semiconductor Packaging
+  type: education
+  sponsor: Ministry of Science and ICT (MSIT)
+  start: 2025-07-01
+  end: 2029-12-31
+- title: Metal Interface Engineering for Highly Reliable Cu Hybrid Bonding at Low Temperature and Low Pressure
+  sponsor: SeoulTech Research Program
+  start: 2025-05-01
+  end: 2026-04-30
+- title: Device–Algorithm–Design–System Co-Optimized 32-Level 3D NAND with Wide-Temperature Compensation
+  sponsor: Ministry of Trade, Industry and Energy (MOTIE)
+  start: 2025-04-01
+  end: 2029-12-31
+- title: Next-Generation Semiconductor Materials, Components and Equipment Back-End Process Workforce Program
+  type: education
+  sponsor: Ministry of Science and ICT (MSIT)
+  start: 2024-03-01
+  end: 2029-02-28
+- title: Memory Device and System Bonding Technology for Near-Sensor Computing
+  sponsor: Ministry of Science and ICT (MSIT)
+  start: 2024-07-01
+  end: 2026-12-31
+- title: High-Reliability Cell Technology and Device–Circuit Integrated Testbed Platform for 3D NAND Flash Memory
+  sponsor: Ministry of Trade, Industry and Energy (MOTIE)
+  start: 2024-04-01
+  end: 2026-12-31
+- title: High-Density Cu-Cu Die-to-Wafer Hybrid Bonding (PIM Artificial Intelligence Semiconductor Core Technology Program)
+  sponsor: Ministry of Science and ICT (MSIT)
+  start: 2022-04-20
+  end: 2026-12-31
+- title: Advanced Multi-Level Cell Operation Schemes and Distribution Simulation for Ultra-High-Density NAND Flash
+  sponsor: Samsung Electronics
+  start: 2024-05-01
+  end: 2026-08-04
+- title: Area-Selective Atomic Layer Deposition for Low-Temperature, Low-Pressure Cu/Oxide Hybrid Bonding
+  sponsor: National Research Foundation of Korea (NRF), Ministry of Science and ICT
+  start: 2022-09-01
+  end: 2025-02-28

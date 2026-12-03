@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Gallery{% endblock %}
+{% block content %}
+<section class="page-head wrap"><p class="eyebrow">Gallery</p><h1>Life in the lab</h1></section>
+<section class="wrap section">
+  {% for a in gallery %}
+  <div class="album" id="{{ a.id }}">
+    <div class="album-head"><h2>{{ a.title }}</h2><time>{{ a.date }}</time></div>
+    <div class="album-grid">
+      {% for img in a.images %}<a href="{{ img }}" target="_blank" rel="noopener"><img src="{{ img }}" alt="{{ a.title }} photo {{ loop.index }}" loading="lazy"></a>{% endfor %}
+    </div>
+  </div>
+  {% endfor %}
+</section>
+{% endblock %}

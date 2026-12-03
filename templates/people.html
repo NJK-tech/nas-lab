@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% set p = lab.professor %}
+{% block title %}People{% endblock %}
+{% block content %}
+<section class="page-head wrap"><p class="eyebrow">People</p><h1>Our team</h1></section>
+
+<section class="wrap section pi">
+  <img class="pi-photo" src="{{ p.photo }}" alt="{{ p.name }}" onerror="this.outerHTML='<div class=&quot;pi-photo missing&quot;>JK</div>'">
+  <div>
+    <p class="eyebrow">Principal Investigator</p>
+    <h2>{{ p.name }} <span class="ko">{{ p.name_ko }}</span></h2>
+    <p class="pi-title">{{ p.title }}, {{ lab.department }}</p>
+    <p class="pi-contact"><a href="mailto:{{ p.email }}">{{ p.email }}</a> · {{ p.phone }} · {{ p.office }}</p>
+    <div class="cv">
+      {% for label, rows in [("Education", p.education), ("Career", p.career), ("Professional activities", p.activities)] %}
+      <div>
+        <h3>{{ label }}</h3>
+        <ul>{% for r in rows %}<li><span>{{ r.period }}</span>{{ r.text }}</li>{% endfor %}</ul>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% set groups = [("phd","Ph.D. Students"),("ms","M.S. Students"),("bsms","Integrated B.S./M.S. Students"),("ug","Undergraduate Researchers")] %}
+<section class="wrap section">
+  <h2>Members</h2>
+  {% for key, label in groups %}
+  {% set g = members | selectattr("degree","equalto",key) | list %}
+  {% if g %}
+  <h3 class="group-title">{{ label }} <span>{{ g | length }}</span></h3>
+  <div class="people-grid">
+    {% for m in g %}
+    <div class="person">
+      {% if m.photo %}<img class="avatar photo" src="{{ m.photo }}" alt="{{ m.name }}">{% else %}<div class="avatar" aria-hidden="true">{{ m.name.split()[0][0] }}{{ m.name.split()[-1][0] }}</div>{% endif %}
+      <div>
+        <b>{{ m.name }}</b>
+        <small>{{ m.major }}{% if m.since %} · since {{ m.since }}{% endif %}</small>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+  {% endif %}
+  {% endfor %}
+</section>
+
+<section class="wrap section">
+  <h2>Alumni</h2>
+  <table class="alumni">
+    <thead><tr><th>Name</th><th>Degree</th><th>Major</th><th>Now at</th></tr></thead>
+    <tbody>
+    {% for a in alumni %}
+    <tr><td>{{ a.name }}</td><td>{{ "M.S." if a.degree == "ms" else ("Ph.D." if a.degree == "phd" else "B.S. (undergraduate researcher)") }}</td><td>{{ a.major }}</td><td>{{ a.now or "—" }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endblock %}

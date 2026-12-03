@@ -1,0 +1,88 @@
+# 갤러리 앨범. 최신이 위로.
+# 현재 사진 주소는 학교 사이트 원본 — 도메인 전환 전에 assets/img/gallery/ 로 옮겨야 함
+- id: graduation-2026-03
+  date: '2026-03-03'
+  title: Congratulations to Min Seong Jeong and Ye Eun Kim on their M.S. graduation
+  images:
+  - https://nas.seoultech.ac.kr/module/upload/file/selectOrignlImageView.do?atchFileId=100000109948&fileSn=0
+  - https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/20260303191722f9da47ca-cbea-4357-880d-7b097b6ac29c.jpg
+  - https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/20260303191745add438d1-0af3-4853-b924-a6c71fb3ec1f.jpg
+  - https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/202603031917453d9d3fbc-6ce5-43fc-b6d6-b46d3ca54a84.jpg
+- id: kcs-2026
+  date: '2026-02-27'
+  title: Korean Conference on Semiconductors (KCS 2026)
+  images:
+  - https://nas.seoultech.ac.kr/module/upload/file/selectOrignlImageView.do?atchFileId=100000109923&fileSn=0
+  - https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/202602272009117287bf09-8e31-4d34-b256-d2ac4d5553e0.jpg
+  - https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/20260227200921bfad3bd9-4816-47aa-ac9f-0137e7579631.jpg
+  - https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/20260227200935b5509797-25fd-4971-b605-65b5e1b0ff68.jpg
+  - https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/2026022720143833e53f9c-5331-4f81-b468-eaa6e2b58195.jpg
+  - https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/202602272016251141816f-fcbc-494d-abe4-0d36595ff659.jpg
+  - https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/202602272017456e9c6c21-0ade-4b48-b207-e0aa0427185f.jpg
+- id: graduation-2026-02
+  date: '2026-02-27'
+  title: Congratulations to Yeon Ju Kim on her M.S. graduation
+  images:
+  - https://nas.seoultech.ac.kr/module/upload/file/selectOrignlImageView.do?atchFileId=100000109919&fileSn=1
+  - https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/202602271945248f9d5faf-8458-408a-8dba-540ff738f815.jpg
+- id: teachers-day-2025
+  date: '2025-05-16'
+  title: Teachers' Day 2025
+  images:
+  - https://nas.seoultech.ac.kr/module/upload/file/selectOrignlImageView.do?atchFileId=100000108704&fileSn=0
+- id: kcs-2025
+  date: '2025-02-14'
+  title: Korean Conference on Semiconductors (KCS 2025)
+  images:
+  - https://nas.seoultech.ac.kr/module/upload/file/selectOrignlImageView.do?atchFileId=100000108701&fileSn=0
+- id: graduation-2025-02
+  date: '2025-03-03'
+  title: Congratulations to Sang Woo Park, our first M.S. graduate
+  images:
+  - https://nas.seoultech.ac.kr/module/upload/file/selectOrignlImageView.do?atchFileId=100000108503&fileSn=0
+  - https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/upload/20000000311/202503031642528d50339d-51bd-459f-8a9b-04f86099b37b.jpg
+- id: impact-2024
+  date: '2024-10-28'
+  title: IMPACT 2024 International Conference, Taipei
+  images:
+  - https://nas.seoultech.ac.kr/module/upload/file/selectOrignlImageView.do?atchFileId=100000107997&fileSn=0
+  - https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/20241028140336660446a8-c5ba-4c03-ae1a-c8b82046b9c3.jpg
+  - https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/20241028150407badf9032-9044-4e76-a82a-92fac51f4867.png
+  - https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/2024102815041681af393d-f6db-4f78-8372-cce1e768341b.png
+  - https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/202410281504279b485c1f-4aa7-4c99-a46e-48aadcd5a196.png
+  - https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/20241028150439d28fc2a7-59d6-4135-bb25-b930b78543f1.png
+- id: birthday-2024
+  date: '2024-09-11'
+  title: Celebrating Prof. Park's birthday
+  images:
+  - https://nas.seoultech.ac.kr/module/upload/file/selectOrignlImageView.do?atchFileId=100000107873&fileSn=0
+  - https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/20240911164151fb5a5d87-8b42-4697-bf95-711ea2f358b0.jpg
+- id: teachers-day-2024
+  date: '2024-05-29'
+  title: Teachers' Day 2024
+  images:
+  - https://nas.seoultech.ac.kr/module/upload/file/selectOrignlImageView.do?atchFileId=100000107407&fileSn=0
+  - https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/2024052913142103b00e9b-6b73-48c0-888c-ec9e11fc7a3b.jpg
+- id: spring-outing-2024
+  date: '2024-04-18'
+  title: NAS Lab spring outing 2024
+  images:
+  - https://nas.seoultech.ac.kr/module/upload/file/selectOrignlImageView.do?atchFileId=100000107266&fileSn=0
+  - https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/20240418135038d920ccaa-0301-4047-a90d-25d8dbd4ba01.jpg
+- id: kcs-2024
+  date: '2024-01-26'
+  title: Korean Conference on Semiconductors (KCS 2024)
+  images:
+  - https://nas.seoultech.ac.kr/module/upload/file/selectOrignlImageView.do?atchFileId=100000107135&fileSn=0
+  - https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000311/202403121359057d38e1d8-4810-4282-8a78-152191d8869c.jpg
+- id: ismp-2023
+  date: '2023-10-27'
+  title: International Symposium on Microelectronics and Packaging (ISMP 2023)
+  images:
+  - https://nas.seoultech.ac.kr/module/upload/file/selectOrignlImageView.do?atchFileId=100000006635&fileSn=0
+  - https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20231031125144f8d964a6-067a-4ea6-b537-8b8fba280bfd.png
+- id: ieie-2023
+  date: '2023-06-29'
+  title: IEIE Summer Conference 2023
+  images:
+  - https://nas.seoultech.ac.kr/module/upload/file/selectOrignlImageView.do?atchFileId=100000006224&fileSn=1

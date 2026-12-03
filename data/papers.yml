@@ -1,0 +1,333 @@
+# 학술지·학회 논문. 최신이 위로.
+# 형식: 저자 전체 이름(교신저자 *), 논문 제목, 학술지 전체 이름, 권·호·쪽, 발행 월·연도, DOI
+# status: submitted(투고 중, 제목만 표시) | accepted(게재 승인) | 생략(게재 완료)
+- year: 2026
+  status: submitted
+  title: Cycling-Robust Horizontal Channel Flash for Highly Stacked 3D NAND in Write-Intensive AI Workloads
+- year: 2026
+  status: submitted
+  title: Read-Disturb-Free Sensing Scheme in Fe-FET based 3D Flash Memory for High-Bandwidth Memory Applications
+- year: 2026
+  status: submitted
+  title: A Vertically Integrated FinFET with MONOS-Controlled Threshold for Non-Volatile Binary/Ternary Logic Reconfigurability
+- year: 2026
+  status: submitted
+  title: Pre-Silicon Co-Optimization of Program Time and Vth Distribution in 3D NAND via Physics-Based ISPP Simulation and MLP Surrogate Modeling
+- year: 2026
+  status: submitted
+  title: 'A Physics-Based DTCO Framework for 3D NAND: Enhancing Performance and ISPP Distribution via Local WL Waveform Control'
+- year: 2026
+  status: submitted
+  title: A Compact Sensing-Degradation Model of Bitline-to-Bitline Coupling in Scaled 3D NAND and Its ISPP Distribution Impact
+- year: 2026
+  status: submitted
+  title: Machine-Learning-Guided Split-Channel Work-Function Engineering for a CMOS-Compatible Ternary FinFET
+- year: 2026
+  status: accepted
+  authors: Yeeun Kim, Jaejoong Jeong, Seul Ki Hong, Byung Jin Cho, and Jong Kyung Park*
+  title: Backside Channel Engineering for Current Boosting and Reliability in 3D NAND Flash Memory
+  venue: IEEE Transactions on Electron Devices
+  details: in press
+  doi: 10.1109/TED.2026.3753597
+- year: 2026
+  status: accepted
+  authors: Kyung Min Shin, Yeon Ju Kim, Seul Ki Hong, and Jong Kyung Park*
+  title: Plasma-Induced Cu₂O Self-Planarization for CMP-Margin-Tolerant Cu/Dielectric Hybrid Bonding
+  venue: IEEE Transactions on Components, Packaging and Manufacturing Technology
+  details: in press
+- year: 2026
+  status: accepted
+  authors: Dong Yun Sung, Ji Yun Lee, Seo Yeon Choi, Hyung Jun Kim, Min Ju Kim, Jong Kyung Park, Sarah Eunkyung Kim, and Seul Ki Hong
+  title: Plasma-Activated Metal–Polymer Direct Bonding for Process Decoupled Integration of Functional Polymer Dielectrics
+  venue: ACS Applied Electronic Materials
+  details: in press
+- year: 2026
+  authors: Min Kim, Taehun Jeon, Kyungmin Shin, Gyohyuk Gu, Byeonghun Lee, Hoesung Ha, Ohhyuk Kwon, Jongseon Seo, Jong Kyung Park*, and Hyunsang Hwang*
+  title: Low Temperature, Fast Copper-to-Copper Bonding Enabled by Microwave-Induced Interfacial Field Amplification
+  venue: ACS Applied Electronic Materials
+  details: vol. 8, no. 18, pp. 8090–8098, Sep. 2026
+  doi: 10.1021/acsaelm.6c01533
+- year: 2026
+  authors: Min Seong Jeong, Kyung Min Shin, Jin Woo Kim, Hye Yeong Jun, Min Gi Choi, Seul Ki Hong, and Jong Kyung Park*
+  title: Grain Boundary Engineering of Pt Passivation Layers for Enhanced Low-Temperature Copper Bonding
+  venue: IEEE Transactions on Components, Packaging and Manufacturing Technology
+  details: vol. 16, no. 11, pp. 2681–2688, Nov. 2026
+  doi: 10.1109/TCPMT.2026.3728185
+- year: 2026
+  authors: Dong Yun Sung, Ji Yun Lee, Seo Yeon Choi, Hyung Jun Kim, Sun Jae Kim, Min Ju Kim, Sarah Eunkyung Kim, Jong Kyung Park, and Seul Ki Hong
+  title: Comparative Effects of O₂ Plasma and Thermal Annealing on the Physicochemical and Electrical Characteristics of iCVD pV3D3 Dielectric Films
+  venue: Polymers
+  details: vol. 18, no. 21, Art. no. 2700, Oct. 2026
+  doi: 10.3390/polym18212700
+- year: 2026
+  authors: Seo Yeon Choi, Soeun Ahn, Seung-heon Chris Baek, Jong Kyung Park, Sarah Eunkyung Kim, and Seul Ki Hong
+  title: Plasma Chemistry Dependent Surface and Electrical Characteristics of ICP RIE Etched Ru Thin Films for Interconnect Applications
+  venue: IEEE Transactions on Components, Packaging and Manufacturing Technology
+  details: '2026'
+  doi: 10.1109/TCPMT.2026.3744661
+- year: 2026
+  authors: Seung Hwan Oh, Sarah Eunkyung Kim, Jong Kyung Park, and Seul Ki Hong
+  title: Analysis of Recovery Characteristics and Parameter Dependence under Dishing in Cu/SiO₂ Interconnect Bonding Structures
+  venue: IEEE Transactions on Components, Packaging and Manufacturing Technology
+  details: vol. 16, no. 7, pp. 1682–1688, Jul. 2026
+  doi: 10.1109/TCPMT.2026.3701074
+- year: 2026
+  authors: Ji Yun Lee, Dong Yun Sung, Sun Jae Kim, Jong Kyung Park, Sarah Eunkyung Kim, Dae-Woo Jeon, Wan Sik Hwang, and Seul Ki Hong
+  title: Overcoming BEOL Thermal Constraints in Heterogeneous Integration of α-Ga₂O₃ UV-C Photodetectors Using Low-Temperature Thermal Compression Bonding
+  venue: IEEE Transactions on Components, Packaging and Manufacturing Technology
+  details: vol. 16, no. 6, pp. 1415–1422, Jun. 2026
+  doi: 10.1109/TCPMT.2026.3694182
+- year: 2026
+  authors: Dong Yun Sung, Ji Yun Lee, Hyung-Jun Kim, Soeun Ahn, Min Ju Kim, Seung-heon Chris Baek, Jong Kyung Park, Sarah Eunkyung Kim, and Seul Ki Hong
+  title: Bonding-Based Method to Prevent Contamination in Polymer Integration for Semiconductor Applications
+  venue: IEEE Transactions on Components, Packaging and Manufacturing Technology
+  details: vol. 16, no. 5, pp. 1180–1184, May 2026
+  doi: 10.1109/TCPMT.2026.3681943
+- year: 2026
+  authors: Seah Min, Sohee Kim, Jong Kyung Park*, and Yun-Heub Song*
+  title: A Gate-All-Around Back-Gated Junctionless 3D NAND Structure for Improved Switching Efficiency and Variability Suppression
+  venue: IEEE International Memory Workshop (IMW)
+  details: pp. 1–4, May 2026
+  doi: 10.1109/IMW68301.2026.11532848
+- year: 2026
+  authors: Jaejoong Jeong, Yeeun Kim, Youngkeun Park, Yeong Kwon Kim, Byung Chul Jang, Jong Kyung Park*, and Byung Jin Cho*
+  title: A Novel Read Disturbance-Free AND-type Backside Ferroelectric Field Effect Transistor (BF-FET) Array for Read-Intensive Artificial Intelligence
+  venue: IEEE Transactions on Electron Devices
+  details: vol. 73, no. 3, pp. 1346–1351, Mar. 2026
+  doi: 10.1109/TED.2026.3656245
+- year: 2025
+  authors: Jaejoong Jeong, Yeeun Kim, Youngkeun Park, Jong Kyung Park, and Byung Jin Cho
+  title: Backside Ferroelectric-assisted Charge Trap Flash (BF-CTF) Device for a Wide Memory Window and Read Disturbance-Free Performance
+  venue: IEEE Electron Device Letters
+  details: vol. 46, no. 11, pp. 2181–2184, Nov. 2025
+  doi: 10.1109/LED.2025.3603028
+- year: 2025
+  authors: Kyung Min Shin, Seul Ki Hong, and Jong Kyung Park*
+  title: Improving Contact Resistivity Extraction by Optimizing Current Distribution in Cu-Cu Bonding
+  venue: IEEE Transactions on Components, Packaging and Manufacturing Technology
+  details: vol. 15, no. 12, pp. 2730–2738, Dec. 2025
+  doi: 10.1109/TCPMT.2025.3629081
+- year: 2025
+  authors: Seon Woo Kim, Kyung Min Shin, and Jong Kyung Park*
+  title: High-Precision Resistance Modeling for 3D Hybrid Bonding with Contact Resistance Integration
+  venue: Journal of Semiconductor Technology and Science
+  details: vol. 25, no. 5, pp. 556–563, Oct. 2025
+  doi: 10.5573/JSTS.2025.25.5.556
+- year: 2025
+  authors: Sang Woo Park, Hee Han, Chi Won Ahn, and Jong Kyung Park*
+  title: Influence of Deposition Conditions on ALD-Based Ru Passivation for Cu-Cu Hybrid Bonding
+  venue: Scientific Reports
+  details: vol. 15, Art. no. 36620, Oct. 2025
+  doi: 10.1038/s41598-025-20296-z
+- year: 2025
+  authors: Yeon Ju Kim, Kyung Min Shin, D. Choi, J. Hyun, B. Jin, and Jong Kyung Park*
+  title: Ultra-Low-Temperature Deposition and Enhanced Bonding of SiCN Films for Advanced 3D Integration
+  venue: IEEE Transactions on Components, Packaging and Manufacturing Technology
+  details: vol. 15, no. 11, pp. 2501–2512, Oct. 2025
+- year: 2025
+  authors: Hyeon Seo Yun, Seul Ki Hong, Seung Jae Baik, Jaeduk Lee, and Jong Kyung Park*
+  title: CatBoost-Based Z-Interference Modeling for Accurate Prediction of Threshold Voltage Distribution in Scaled 3-D NAND Flash
+  venue: IEEE Transactions on Electron Devices
+  details: vol. 72, no. 9, pp. 4851–4855, Sep. 2025
+  doi: 10.1109/TED.2025.3589196
+- year: 2025
+  authors: Jihun Kim, Nam Ki Hwang, Seul Ki Hong, Min Ju Kim, and Jong Kyung Park*
+  title: Advanced Polymer Dry Etching Processes for Enhanced Cu/Polymer Hybrid Bonding
+  venue: IEEE Transactions on Components, Packaging and Manufacturing Technology
+  details: vol. 15, no. 8, pp. 1795–1802, Aug. 2025
+  doi: 10.1109/TCPMT.2025.3584053
+- year: 2025
+  authors: Seung Hwan Oh, Tae Yeong Hong, Sarah Eunkyung Kim, Jong Kyung Park, and Seul Ki Hong
+  title: Layout Design Strategies for Scaling Down Semiconductor Systems Based on Current Flow Analysis in Interconnect
+  venue: Applied Sciences
+  details: vol. 15, no. 7, Art. no. 3944, Apr. 2025
+  doi: 10.3390/app15073944
+- year: 2025
+  authors: Yeeun Kim, Jaejoong Jeong, Seul Ki Hong, Byung Jin Cho, and Jong Kyung Park*
+  title: Improving Cell Current in 3D NAND Flash Memory with Fixed Oxide Charge
+  venue: Solid-State Electronics
+  details: vol. 225, Art. no. 109072, Jan. 2025
+- year: 2024
+  authors: Hyeon Seo Yun and Jong Kyung Park*
+  title: Improving Z-Interference and Program Disturbance in 3D NAND Flash Memory Using Asymmetric Program-Pass Voltage
+  venue: Journal of Semiconductor Technology and Science
+  details: vol. 24, no. 6, pp. 565–571, Dec. 2024
+  doi: 10.5573/JSTS.2024.24.6.565
+- year: 2024
+  authors: Tae Yeong Hong, Jong Kyung Park, and Seul Ki Hong
+  title: Reducing Interface Resistance in Semiconductor System Through the Integration of Graphene
+  venue: Electronics
+  details: vol. 13, no. 21, Art. no. 4305, Nov. 2024
+  doi: 10.3390/electronics13214305
+- year: 2024
+  authors: Seung Won Lee, Hak Jun Ban, Jong Kyung Park, Dong Jin Ji, and Seul Ki Hong
+  title: Analyzing the Influence of Source/Drain Growth Height and Lateral Growth Depth in FinFETs through XGBoost and SHAP
+  venue: IEEE Electron Device Letters
+  details: vol. 45, no. 10, pp. 1714–1716, Oct. 2024
+  doi: 10.1109/LED.2024.3449243
+- year: 2024
+  authors: Tae Yeong Hong, Sarah Eunkyung Kim, Jong Kyung Park, and Seul Ki Hong
+  title: Analysis of Signal Transmission Efficiency in Semiconductor Interconnect and Proposal of Enhanced Structures
+  venue: Micromachines
+  details: vol. 15, no. 10, Art. no. 1207, Sep. 2024
+  doi: 10.3390/mi15101207
+- year: 2024
+  authors: Jihun Kim and Jong Kyung Park*
+  title: The Polymer Bonding for Low-Temperature Cu Hybrid Bonding
+  venue: Journal of the Microelectronics and Packaging Society
+  details: vol. 31, no. 3, pp. 1–9, 2024
+- year: 2024
+  authors: Yu Jin Choi, Seul Ki Hong, and Jong Kyung Park*
+  title: Innovative Programming Approaches to Address Z-Interference in High-Density 3D NAND Flash Memory
+  venue: Electronics
+  details: vol. 13, no. 16, Art. no. 3123, Aug. 2024
+  doi: 10.3390/electronics13163123
+- year: 2024
+  authors: Hee Young Bae, Seul Ki Hong, and Jong Kyung Park*
+  title: Systematic Analysis of Spacer and Gate Length Scaling on Memory Characteristics in 3D NAND Flash Memory
+  venue: Applied Sciences
+  details: vol. 14, no. 15, Art. no. 6689, Jul. 2024
+  doi: 10.3390/app14156689
+- year: 2024
+  authors: Jong-Kyung Park and Seul-Ki Hong
+  title: A Self-Aligned Process for Simultaneous Fabrication of Short Channel and Spacer in Semiconductor Devices
+  venue: Journal of Semiconductor Technology and Science
+  details: vol. 24, no. 3, pp. 179–183, Jun. 2024
+  doi: 10.5573/JSTS.2024.06.24.3.179
+- year: 2024
+  authors: Sang Woo Park, Seul Ki Hong, Sarah Eunkyung Kim, and Jong Kyung Park*
+  title: First Demonstration of Enhanced Cu-Cu Bonding at Low Temperature with Ruthenium Passivation Layer
+  venue: IEEE Access
+  details: vol. 12, pp. 82396–82401, Jun. 2024
+  doi: 10.1109/ACCESS.2024.3409622
+- year: 2024
+  authors: Jihun Kim, Nam Ki Hwang, Seul Ki Hong, Min Ju Kim, and Jong Kyung Park*
+  title: Facilitating 3D Multichip Integration through Low-Temperature Polymer-to-Polymer Bonding
+  venue: ACS Applied Electronic Materials
+  details: vol. 6, no. 5, pp. 3915–3924, May 2024
+  doi: 10.1021/acsaelm.4c00577
+- year: 2024
+  authors: Jong Kyung Park and Seul Ki Hong
+  title: A New 3-Dimensional Graphene Vertical Transistor with Channel Length Determination Using Dielectric Thickness
+  venue: Electronics
+  details: vol. 13, no. 7, Art. no. 1356, Apr. 2024
+  doi: 10.3390/electronics13071356
+- year: 2024
+  authors: Jong Kyung Park and Seul Ki Hong
+  title: Phase-Shift Controller for Analog Device Application using 2-D Material
+  venue: Carbon Letters
+  details: vol. 34, no. 6, pp. 1667–1672, Apr. 2024
+  doi: 10.1007/s42823-024-00704-6
+- year: 2024
+  authors: Min Seong Jeong, Sang Woo Park, Yeon Ju Kim, Ji Hun Kim, Seul Ki Hong, Sarah Eunkyung Kim, and Jong Kyung Park*
+  title: Unraveling Diffusion Behavior in Cu-to-Cu Direct Bonding with Metal Passivation Layers
+  venue: Scientific Reports
+  details: vol. 14, Art. no. 6665, Mar. 2024
+  doi: 10.1038/s41598-024-57379-2
+- year: 2024
+  authors: Yeeun Kim, Seul Ki Hong, and Jong Kyung Park*
+  title: Optimizing Confined Nitride Trap Layers for Improved Z-Interference in 3D NAND Flash Memory
+  venue: Electronics
+  details: vol. 13, no. 6, Art. no. 1020, Mar. 2024
+  doi: 10.3390/electronics13061020
+- year: 2023
+  authors: Yeon Ju Kim, Sang Woo Park, Min Seong Jeong, Ji Hun Kim, and Jong Kyung Park*
+  title: A Review on the Bonding Characteristics of SiCN for Low-temperature Cu Hybrid Bonding
+  venue: Journal of the Microelectronics and Packaging Society
+  details: vol. 30, no. 4, pp. 8–16, 2023
+- year: 2023
+  authors: Tae Yeong Hong, Sarah Eunkyung Kim, Jong Kyung Park, and Seul Ki Hong
+  title: Guidelines for Area Ratio between Metal Lines and Vias to Improve the Reliability of Interconnect Systems in High-Density Electronic Devices
+  venue: Electronics
+  details: vol. 12, no. 21, Art. no. 4403, Oct. 2023
+  doi: 10.3390/electronics12214403
+- year: 2022
+  authors: Jong Kyung Park and Sarah Eunkyung Kim
+  title: A Review of Cell Operation Algorithm for 3D NAND Flash Memory
+  venue: Applied Sciences
+  details: vol. 12, no. 21, Art. no. 10697, Oct. 2022
+  doi: 10.3390/app122110697
+- year: 2016
+  authors: Seung-Yoon Kim, Jong Kyung Park, Wan Sik Hwang, Seung-Jun Lee, Ki-Hong Lee, Seung Ho Pyi, and Byung Jin Cho
+  title: Dependence of Grain Size on the Performance of a Polysilicon Channel TFT for 3D NAND Flash Memory
+  venue: Journal of Nanoscience and Nanotechnology
+  details: vol. 16, no. 5, pp. 5044–5048, May 2016
+  doi: 10.1166/jnn.2016.12251
+- year: 2014
+  authors: Jong Kyung Park, Ki-Hong Lee, Seung Ho Pyi, Seok-Hee Lee, and Byung Jin Cho
+  title: Improvement of the Multi-Level Cell Performance by a Soft Program Method in Flash Memory Devices
+  venue: Solid-State Electronics
+  details: vol. 94, pp. 86–90, Apr. 2014
+  doi: 10.1016/j.sse.2014.02.012
+- year: 2014
+  authors: Jong Kyung Park, Seung-Yoon Kim, Ki-Hong Lee, Seung Ho Pyi, Seok-Hee Lee, and Byung Jin Cho
+  title: Surface-controlled Ultrathin (2 nm) Poly-Si Channel Junctionless FET towards 3D NAND Flash Memory Applications
+  venue: Symposium on VLSI Technology
+  details: pp. 1–2, Jun. 2014
+  doi: 10.1109/VLSIT.2014.6894385
+- year: 2013
+  authors: Wan Sik Hwang, Maja Remskar, Rusen Yan, Tom Kosel, Jong Kyung Park, Byung Jin Cho, Wilfried Haensch, Huili Grace Xing, Alan Seabaugh, and Debdeep Jena
+  title: Comparative Study of Chemically Synthesized and Exfoliated Multilayer MoS₂ Field-Effect Transistors
+  venue: Applied Physics Letters
+  details: vol. 102, no. 4, Art. no. 043116, Jan. 2013
+  doi: 10.1063/1.4789975
+- year: 2012
+  authors: Jong Kyung Park, Dong-Il Moon, Yang-Kyu Choi, Seok-Hee Lee, Ki-Hong Lee, Seung Ho Pyi, and Byung Jin Cho
+  title: Origin of Transient Vth Shift after Erase and Its Impact on 2D/3D Structure Charge Trap Flash Memory Cell Operations
+  venue: IEEE International Electron Devices Meeting (IEDM)
+  details: pp. 2.4.1–2.4.4, Dec. 2012
+  doi: 10.1109/IEDM.2012.6478964
+- year: 2012
+  authors: Jong Kyung Park, Seok-Hee Lee, Jae Sub Oh, Ki-Hong Lee, Seung Ho Pyi, and Byung Jin Cho
+  title: Improvement of Charge Retention in Flash Memory Devices by Very Light Doping of Lanthanum into an Aluminum-Oxide Blocking Layer
+  venue: Applied Physics Express
+  details: vol. 5, no. 8, Art. no. 081102, Aug. 2012
+  doi: 10.1143/APEX.5.081102
+- year: 2012
+  authors: Seung Min Song, Jong Kyung Park, One Jae Sul, and Byung Jin Cho
+  title: Determination of Work Function of Graphene under a Metal Electrode and Its Role in Contact Resistance
+  venue: Nano Letters
+  details: vol. 12, no. 8, pp. 3887–3892, Jul. 2012
+  doi: 10.1021/nl300266p
+- year: 2012
+  authors: Jong Kyung Park, Seung Min Song, Jeong Hun Mun, and Byung Jin Cho
+  title: Dramatic Improvement of High-K Gate Dielectric Reliability by Replacing Metal Gate Electrode with Mono-Layer Graphene
+  venue: Symposium on VLSI Technology
+  details: pp. 31–32, Jun. 2012
+  doi: 10.1109/VLSIT.2012.6242446
+- year: 2011
+  authors: Jong Kyung Park, Seung Min Song, Jeong Hun Mun, and Byung Jin Cho
+  title: Graphene Gate Electrode for MOS Structure-Based Electronic Devices
+  venue: Nano Letters
+  details: vol. 11, no. 12, pp. 5383–5386, Nov. 2011
+  doi: 10.1021/nl202983x
+- year: 2011
+  authors: Jong Kyung Park, Youngmin Park, Seok-Hee Lee, Sung Kyu Im, Jae Sub Oh, Moon Sig Joo, Kwon Hong, and Byung Jin Cho
+  title: Lanthanum-Oxide-Doped Nitride Charge-Trap Layer for a TANOS Memory Device
+  venue: IEEE Transactions on Electron Devices
+  details: vol. 58, no. 10, pp. 3314–3320, Oct. 2011
+  doi: 10.1109/TED.2011.2161993
+- year: 2011
+  authors: Jong Kyung Park, Youngmin Park, Seok-Hee Lee, Sung Kyu Lim, Jae Sub Oh, Moon Sig Joo, Kwon Hong, and Byung Jin Cho
+  title: Mechanism of Date Retention Improvement by High Temperature Annealing of Al₂O₃ Blocking Layer in Flash Memory Device
+  venue: Japanese Journal of Applied Physics
+  details: vol. 50, no. 4S, Art. no. 04DD07, Apr. 2011
+  doi: 10.7567/JJAP.50.04DD07
+- year: 2010
+  authors: Jong Kyung Park, Youngmin Park, Myeong Ho Song, Sung Kyu Lim, Jae Sub Oh, Moon Sig Joo, Kwon Hong, and Byung Jin Cho
+  title: Cubic-Structured HfLaO for the Blocking Layer of a Charge-Trap Type Flash Memory Device
+  venue: Applied Physics Express
+  details: vol. 3, no. 9, Art. no. 091501, Aug. 2010
+  doi: 10.1143/APEX.3.091501
+- year: 2010
+  authors: Jong Kyung Park, Youngmin Park, Sung Kyu Lim, Jae Sub Oh, Moon Sig Joo, Kwon Hong, and Byung Jin Cho
+  title: Improvement of Memory Performance by High Temperature Annealing of the Al₂O₃ Blocking Layer in a Charge-Trap Type Flash Memory Device
+  venue: Applied Physics Letters
+  details: vol. 96, no. 22, Art. no. 222902, May 2010
+  doi: 10.1063/1.3442502
+- year: 2010
+  authors: Youngmin Park, Jong Kyung Park, Myeong Ho Song, Sung Kyu Lim, Jae Sub Oh, Moon Sig Joo, Kwon Hong, and Byung Jin Cho
+  title: Structural and Compositional Dependence of Gadolinium-Aluminum Oxide for the Application of Charge-Trap-Type Nonvolatile Memory Devices
+  venue: Applied Physics Letters
+  details: vol. 96, no. 5, Art. no. 052907, Feb. 2010
+  doi: 10.1063/1.3309693

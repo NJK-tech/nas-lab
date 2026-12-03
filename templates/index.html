@@ -1,0 +1,102 @@
+{% extends "base.html" %}
+{% block title %}Home<section class="wrap section">
+  <div class="section-head"><h2>Gallery</h2><a href="gallery.html">All photos →</a></div>
+  <div class="gallery-strip">
+    {% for a in gallery[:4] %}{% if a.images %}<a href="gallery.html#{{ a.id }}"><img src="{{ a.images[0] }}" alt="{{ a.title }}" loading="lazy"><span>{{ a.title }}</span></a>{% endif %}{% endfor %}
+  </div>
+</section>
+
+<section class="glance">
+  <div class="wrap glance-inner">
+    <span>NAS Lab at a glance</span>
+    <span><b>{{ papers | rejectattr("status","equalto","submitted") | list | length }}</b> papers</span>
+    <span><b>{{ presentations | length }}</b> presentations</span>
+    <span><b>{{ patents | length }}</b> patents</span>
+    <span><b>{{ members | length }}</b> members</span>
+    <span><b>{{ alumni | length }}</b> alumni</span>
+  </div>
+</section>
+{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="wrap hero-inner">
+  <div class="hero-copy">
+    <p class="eyebrow">{{ lab.department }} · SeoulTech</p>
+    <h1>{{ lab.tagline }}</h1>
+    <p class="lede">{{ lab.intro }}</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="research.html">Our research</a>
+      <a class="btn" href="contact.html">Join us</a>
+    </div>
+  </div>
+  <svg class="hero-art" viewBox="0 0 420 380" aria-hidden="true">
+    <defs>
+      <linearGradient id="top" x1="0" x2="1"><stop offset="0" stop-color="#f4f8fa"/><stop offset="1" stop-color="#c9dbe4"/></linearGradient>
+      <linearGradient id="cu" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f0a46b"/><stop offset="1" stop-color="#b4622a"/></linearGradient>
+      <g id="die">
+        <path d="M210 0 L400 95 L210 190 L20 95 Z" fill="url(#top)"/>
+        <path d="M20 95 L210 190 L210 214 L20 119 Z" fill="#9fbccb"/>
+        <path d="M400 95 L210 190 L210 214 L400 119 Z" fill="#7fa3b5"/>
+        <path d="M210 0 L400 95" stroke="#fff" stroke-width="1.5" opacity=".8"/>
+      </g>
+      <g id="bump"><rect x="-5" y="-14" width="10" height="16" rx="2" fill="url(#cu)"/><ellipse cy="-14" rx="5" ry="2.6" fill="#f7c39a"/></g>
+    </defs>
+    <ellipse cx="210" cy="330" rx="200" ry="40" fill="#000" opacity=".18"/>
+    <use href="#die" y="140"/>
+    <g><use href="#bump" x="162" y="201"/><use href="#bump" x="138" y="213"/><use href="#bump" x="114" y="225"/><use href="#bump" x="210" y="201"/><use href="#bump" x="186" y="213"/><use href="#bump" x="162" y="225"/><use href="#bump" x="138" y="237"/><use href="#bump" x="114" y="249"/><use href="#bump" x="258" y="201"/><use href="#bump" x="234" y="213"/><use href="#bump" x="210" y="225"/><use href="#bump" x="186" y="237"/><use href="#bump" x="162" y="249"/><use href="#bump" x="138" y="261"/><use href="#bump" x="114" y="273"/><use href="#bump" x="282" y="213"/><use href="#bump" x="258" y="225"/><use href="#bump" x="234" y="237"/><use href="#bump" x="210" y="249"/><use href="#bump" x="186" y="261"/><use href="#bump" x="162" y="273"/><use href="#bump" x="138" y="285"/><use href="#bump" x="306" y="225"/><use href="#bump" x="282" y="237"/><use href="#bump" x="258" y="249"/><use href="#bump" x="234" y="261"/><use href="#bump" x="210" y="273"/><use href="#bump" x="186" y="285"/><use href="#bump" x="162" y="297"/><use href="#bump" x="306" y="249"/><use href="#bump" x="282" y="261"/><use href="#bump" x="258" y="273"/><use href="#bump" x="234" y="285"/><use href="#bump" x="210" y="297"/><use href="#bump" x="306" y="273"/><use href="#bump" x="282" y="285"/><use href="#bump" x="258" y="297"/></g>
+    <use href="#die" y="70"/>
+    <g><use href="#bump" x="162" y="131"/><use href="#bump" x="138" y="143"/><use href="#bump" x="114" y="155"/><use href="#bump" x="210" y="131"/><use href="#bump" x="186" y="143"/><use href="#bump" x="162" y="155"/><use href="#bump" x="138" y="167"/><use href="#bump" x="114" y="179"/><use href="#bump" x="258" y="131"/><use href="#bump" x="234" y="143"/><use href="#bump" x="210" y="155"/><use href="#bump" x="186" y="167"/><use href="#bump" x="162" y="179"/><use href="#bump" x="138" y="191"/><use href="#bump" x="114" y="203"/><use href="#bump" x="282" y="143"/><use href="#bump" x="258" y="155"/><use href="#bump" x="234" y="167"/><use href="#bump" x="210" y="179"/><use href="#bump" x="186" y="191"/><use href="#bump" x="162" y="203"/><use href="#bump" x="138" y="215"/><use href="#bump" x="306" y="155"/><use href="#bump" x="282" y="167"/><use href="#bump" x="258" y="179"/><use href="#bump" x="234" y="191"/><use href="#bump" x="210" y="203"/><use href="#bump" x="186" y="215"/><use href="#bump" x="162" y="227"/><use href="#bump" x="306" y="179"/><use href="#bump" x="282" y="191"/><use href="#bump" x="258" y="203"/><use href="#bump" x="234" y="215"/><use href="#bump" x="210" y="227"/><use href="#bump" x="306" y="203"/><use href="#bump" x="282" y="215"/><use href="#bump" x="258" y="227"/></g>
+    <use href="#die" y="0"/>
+    <g stroke="#2e6f8e" stroke-width="1" opacity=".35"><path d="M39 85.5 L229 180.5"/><path d="M58 76.0 L248 171.0"/><path d="M77 66.5 L267 161.5"/><path d="M96 57.0 L286 152.0"/><path d="M115 47.5 L305 142.5"/><path d="M134 38.0 L324 133.0"/><path d="M153 28.5 L343 123.5"/><path d="M172 19.0 L362 114.0"/><path d="M191 9.5 L381 104.5"/></g>
+  </svg>
+  </div>
+</section>
+
+<section class="wrap section">
+  <div class="section-head"><h2>Research</h2><a href="research.html">All research →</a></div>
+  <div class="cards three">
+    {% for r in lab.research %}
+    <a class="card research-card" href="research.html#{{ r.id }}">
+      <h3>{{ r.title }}</h3>
+      <p class="card-sub">{{ r.subtitle }}</p>
+      <p>{{ r.summary }}</p>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="wrap section split">
+  <div>
+    <div class="section-head"><h2>News</h2><a href="news.html">All news →</a></div>
+    <ul class="news-list">
+      {% for n in news[:4] %}
+      <li><time>{{ n.date }}</time><div><b>{{ n.title }}</b><p>{{ n.body }}</p></div></li>
+      {% endfor %}
+    </ul>
+  </div>
+  <aside class="recruit">
+    <p class="eyebrow">Open positions</p>
+    <h3>We are recruiting</h3>
+    <p>{{ lab.recruiting }}</p>
+    <a class="btn primary" href="mailto:{{ lab.professor.email }}">Email Prof. Park</a>
+  </aside>
+</section>
+<section class="wrap section">
+  <div class="section-head"><h2>Gallery</h2><a href="gallery.html">All photos →</a></div>
+  <div class="gallery-strip">
+    {% for a in gallery[:4] %}{% if a.images %}<a href="gallery.html#{{ a.id }}"><img src="{{ a.images[0] }}" alt="{{ a.title }}" loading="lazy"><span>{{ a.title }}</span></a>{% endif %}{% endfor %}
+  </div>
+</section>
+
+<section class="glance">
+  <div class="wrap glance-inner">
+    <span>NAS Lab at a glance</span>
+    <span><b>{{ papers | rejectattr("status","equalto","submitted") | list | length }}</b> papers</span>
+    <span><b>{{ presentations | length }}</b> presentations</span>
+    <span><b>{{ patents | length }}</b> patents</span>
+    <span><b>{{ members | length }}</b> members</span>
+    <span><b>{{ alumni | length }}</b> alumni</span>
+  </div>
+</section>
+{% endblock %}

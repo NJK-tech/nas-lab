@@ -1,0 +1,89 @@
+name: Nano-AI Semiconductor Laboratory
+short_name: NAS Lab
+name_ko: 나노인공지능반도체연구실
+university: Seoul National University of Science and Technology (SeoulTech)
+department: Department of Semiconductor Engineering
+tagline: Devices, processes and architectures for next-generation AI systems
+intro: >-
+  We conduct multidisciplinary research on advanced processes, devices, and
+  architectures for next-generation AI systems, with a focus on core
+  semiconductor technologies such as 3D memory devices and 3D heterogeneous
+  integration.
+recruiting: >-
+  We are looking for motivated undergraduate students, graduate students
+  (M.S./Ph.D.), and postdoctoral researchers. If you are interested, please
+  contact Prof. Park (jkpark1@seoultech.ac.kr).
+
+professor:
+  name: Jong Kyung Park
+  name_ko: 박종경
+  title: Associate Professor
+  email: jkpark1@seoultech.ac.kr
+  phone: +82-2-970-9795
+  office: "#202, Davinci Hall, SeoulTech"
+  photo: https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20231221142301acb59590-cdc7-4e03-96f9-7bf6ea12e9dd.jpg
+  education:
+    - {period: "2014", text: "Ph.D., Electrical Engineering, Korea Advanced Institute of Science and Technology (KAIST)"}
+    - {period: "2010", text: "M.S., Electrical Engineering, Korea Advanced Institute of Science and Technology (KAIST)"}
+    - {period: "2008", text: "B.S., Electrical Engineering, Yonsei University"}
+  career:
+    - {period: "2026.04 – present", text: "Associate Professor, Seoul National University of Science and Technology"}
+    - {period: "2022.02 – 2026.03", text: "Assistant Professor, Seoul National University of Science and Technology"}
+    - {period: "2014.02 – 2022.01", text: "Senior Research Engineer, SK hynix"}
+  activities:
+    - {period: "2025 –", text: "Advisory Professor, mySUNI (SK Group corporate education platform)"}
+    - {period: "2025 –", text: "Technical Committee Member, Korean Conference on Semiconductors (KCS)"}
+    - {period: "2025 –", text: "Board Member, Seoul Technopark"}
+    - {period: "2024 – 2025", text: "Director, Semiconductor Center, SeoulTech"}
+    - {period: "2023 –", text: "Editorial Director, Korean Microelectronics and Packaging Society (KMEPS)"}
+    - {period: "2022 – 2024", text: "Department Chair, Department of Semiconductor Engineering, SeoulTech"}
+    - {period: "2022 –", text: "Advisory Professor, Future Technology Committee, Samsung Electronics"}
+
+research:
+  - id: memory
+    title: Memory Devices
+    subtitle: 3D NAND Flash
+    image: https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20220513160756fa67ed9e-ed74-4518-b707-8fee898b450e.png
+    summary: Device physics, modeling and design-technology co-optimization for highly stacked 3D NAND flash.
+    description: >-
+      We study the device physics that limits highly stacked 3D NAND flash, from cell-to-cell
+      (Z-) interference and bitline coupling to program speed, retention and cycling reliability,
+      and turn it into compact and statistical models that predict threshold-voltage distributions.
+      Combining TCAD simulation with machine-learning surrogate models, we carry out
+      design-technology co-optimization (DTCO) before silicon, grounded in years of industrial
+      NAND development experience. On this basis we propose new cell structures and operating
+      schemes, such as backside channel engineering, horizontal-channel flash for write-intensive
+      AI workloads and asymmetric program-pass biasing.
+    keywords: [3D NAND, Z-interference, ISPP, Compact modeling, DTCO, TCAD, Machine learning]
+  - id: integration
+    title: 3D Heterogeneous Integration
+    subtitle: Cu Hybrid Bonding
+    image: https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20231221145417ba5eab6b-e82b-4c3a-a1f7-37710f6a71fa.png
+    summary: Low-temperature Cu/dielectric hybrid bonding for chiplet and high-bandwidth memory stacking.
+    description: >-
+      We develop low-temperature Cu/dielectric hybrid bonding processes for chiplet and
+      high-bandwidth memory stacking, including metal passivation layers (Ru, Pt) that protect
+      the Cu surface, low-temperature SiCN and polymer bonding dielectrics, and microwave-assisted
+      Cu-Cu bonding. Alongside the process work, we design test structures and models that extract
+      ultra-low contact resistivity at the bonding interface and quantify how Cu dishing, pad
+      design and CMP margin affect bonding quality, to establish a process window that is
+      validated both electrically and mechanically.
+    keywords: [Hybrid bonding, Cu-Cu bonding, Metal passivation, SiCN, Polymer bonding, Contact resistance]
+  - id: neuromorphic
+    title: Ferroelectric and Emerging Devices
+    subtitle: Devices for AI Hardware
+    image: https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/202312211458592f14f49f-081b-47f6-99e5-96c8200797d3.png
+    summary: Ferroelectric and reconfigurable devices that bring memory and logic closer for AI computing.
+    description: >-
+      We explore ferroelectric field-effect transistors and backside ferroelectric structures as
+      building blocks for AI hardware, targeting read-disturbance-free memory arrays for
+      read-intensive inference and wider memory windows in charge-trap flash. We also investigate
+      reconfigurable and multi-valued logic devices, such as FinFETs with non-volatile ternary
+      operation, that merge memory and logic functions for energy-efficient computing.
+    keywords: [FeFET, Ferroelectric memory, Neuromorphic computing, Ternary logic, Reconfigurable FinFET]
+
+contact:
+  office: "#202, Davinci Hall, 232 Gongneung-ro, Nowon-gu, Seoul 01811, Korea"
+  lab: "#210, Changjo Hall, 232 Gongneung-ro, Nowon-gu, Seoul 01811, Korea"
+  people:
+    - {role: Professor, name: "Jong Kyung Park (박종경)", email: jkpark1@seoultech.ac.kr}

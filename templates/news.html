@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}News{% endblock %}
+{% block content %}
+<section class="page-head wrap"><p class="eyebrow">News</p><h1>Lab news</h1></section>
+<section class="wrap section">
+  <ul class="news-list wide">
+    {% for n in news %}
+    <li><time>{{ n.date }}</time><div><b>{{ n.title }}</b><p>{{ n.body }}</p>{% if n.image %}<img src="{{ n.image }}" alt="" loading="lazy">{% endif %}</div></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endblock %}

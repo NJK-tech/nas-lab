@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Contact{% endblock %}
+{% block content %}
+<section class="page-head wrap"><p class="eyebrow">Contact</p><h1>Get in touch</h1></section>
+<section class="wrap section split">
+  <div>
+    <h2>Join us</h2>
+    <p class="lede">{{ lab.recruiting }}</p>
+    <table class="alumni">
+      <thead><tr><th>Role</th><th>Name</th><th>Email</th></tr></thead>
+      <tbody>{% for c in lab.contact.people %}<tr><td>{{ c.role }}</td><td>{{ c.name }}</td><td><a href="mailto:{{ c.email }}">{{ c.email }}</a></td></tr>{% endfor %}</tbody>
+    </table>
+  </div>
+  <aside class="recruit">
+    <p class="eyebrow">Address</p>
+    <h3>Professor's office</h3><p>{{ lab.contact.office }}</p>
+    <h3>Laboratory</h3><p>{{ lab.contact.lab }}</p>
+    <a class="btn" href="https://map.naver.com/p/search/서울과학기술대학교" target="_blank" rel="noopener">Open map</a>
+  </aside>
+</section>
+{% endblock %}

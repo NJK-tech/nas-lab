@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block title %}Publications{% endblock %}
+{% macro entry(x) %}
+<li class="pub" data-search="{{ (x.title ~ ' ' ~ (x.authors or '') ~ ' ' ~ (x.venue or '')) | lower }}">
+  <p class="pub-title">{{ x.title }}{% if x.status %} <span class="tag {{ x.status }}">{{ x.status | capitalize }}</span>{% endif %}</p>
+  {% if x.authors %}<p class="pub-authors">{{ x.authors | pi }}</p>{% endif %}
+  {% if x.venue %}<p class="pub-venue"><em>{{ x.venue }}</em>{% if x.details %}, {{ x.details }}{% endif %}.{% if x.doi %} <a class="doi" href="https://doi.org/{{ x.doi }}" target="_blank" rel="noopener">DOI: {{ x.doi }}</a>{% endif %}</p>{% endif %}
+</li>
+{% endmacro %}
+{% block content %}
+<section class="page-head wrap"><p class="eyebrow">Publications</p><h1>Papers, talks &amp; patents</h1></section>
+<section class="wrap section">
+  <div class="pub-tools">
+    <nav class="tabs">
+      <a href="#papers">Papers <span>{{ papers | length }}</span></a>
+      <a href="#presentations">Presentations <span>{{ presentations | length }}</span></a>
+      <a href="#patents">Patents <span>{{ patents | length }}</span></a>
+      <a href="#books">Books <span>{{ books | length }}</span></a>
+    </nav>
+    <input type="search" id="pub-search" placeholder="Search title, author, venue…" aria-label="Search publications">
+  </div>
+
+  {% for key, label, items in [("papers","Papers",papers),("presentations","Presentations",presentations),("books","Books",books)] %}
+  <div class="pub-section" id="{{ key }}">
+    <h2>{{ label }}</h2>
+    {% for year, group in (items | by_year).items() %}
+    <div class="year-group"><h3>{{ year }}</h3><ol>{% for x in group %}{{ entry(x) }}{% endfor %}</ol></div>
+    {% endfor %}
+  </div>
+  {% if key == "presentations" %}
+  <div class="pub-section" id="patents">
+    <h2>Patents</h2>
+    <ol class="patents">
+      {% for x in patents %}
+      <li class="pub" data-search="{{ x.title | lower }}">
+        <p class="pub-title"><span class="tag country">{{ x.country }}</span> {{ x.title }}</p>
+        <p class="pub-venue">{% if x.app %}Application {{ x.app }}{% endif %}{% if x.app and x.reg %} · {% endif %}{% if x.reg %}<b>Registered {{ x.reg }}</b>{% endif %}</p>
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+  {% endif %}
+  {% endfor %}
+</section>
+<script>
+const q = document.getElementById('pub-search');
+q.addEventListener('input', () => {
+  const t = q.value.trim().toLowerCase();
+  document.querySelectorAll('.pub').forEach(li => li.hidden = t && !li.dataset.search.includes(t));
+  document.querySelectorAll('.year-group').forEach(g => g.hidden = ![...g.querySelectorAll('.pub')].some(li => !li.hidden));
+});
+</script>
+{% endblock %}

@@ -1,0 +1,44 @@
+# 구성원 — 과정(degree): phd | ms | bsms | ug
+# 졸업하면 members 에서 지우고 alumni 에 추가합니다.
+# 사진: assets/img/people/ 에 파일을 넣고 photo: assets/img/people/파일명.jpg 를 적습니다. 없으면 이니셜이 표시됩니다.
+# 외부 공개를 원하지 않는 구성원은 목록에 넣지 않습니다.
+members:
+  - {name: Hyun Seo Yoon, degree: phd, since: "2024.03", major: Semiconductor Engineering}
+  - {name: Tony Ahn, degree: phd, since: "2025.09", major: Semiconductor Engineering}
+  - {name: Kyung Min Shin, degree: ms, since: "2024.09", major: Semiconductor Engineering}
+  - {name: Taehun Jeon, degree: ms, since: "2025.09", major: Semiconductor Engineering}
+  - {name: Seah Min, degree: ms, since: "2026.03", major: Semiconductor Engineering}
+  - {name: Hyeonjae Jeon, degree: ms, since: "2026.03", major: Semiconductor Engineering}
+  - {name: Seongyong Cho, degree: ms, since: "2026.03", major: Semiconductor Engineering}
+  - {name: Donghee Lee, degree: ms, since: "2026.03", major: Semiconductor Engineering}
+  - {name: Seokhun Kang, degree: ms, since: "2026.03", major: Semiconductor Engineering}
+  - {name: Geum-tae Lee, degree: ms, since: "2026.03", major: Semiconductor Engineering}
+  - {name: Euntaek Lim, degree: bsms, major: Mechanical System Design Engineering}
+  - {name: Jonnki Lee, degree: bsms, major: Electrical Engineering}
+  - {name: Narim Kim, degree: ug, major: Chemical and Biomolecular Engineering}
+  - {name: Siheon Kim, degree: ug, major: Electrical and Information Engineering}
+  - {name: Jeonghoon Moon, degree: ug, major: Electrical and Information Engineering}
+  - {name: Seungho Lee, degree: ug, major: Electrical Engineering}
+  - {name: Donghwan Shin, degree: ug, major: Electrical Engineering}
+
+alumni:
+  - {name: Sang Woo Park, degree: ms, major: Semiconductor Engineering, now: Micron}
+  - {name: Yeonju Kim, degree: ms, major: Semiconductor Engineering, now: Micron}
+  - {name: Min Seong Jeong, degree: ms, major: Semiconductor Engineering, now: imec}
+  - {name: Ji Hun Kim, degree: ms, major: Semiconductor Engineering, now: Lam Research}
+  - {name: Ye Eun Kim, degree: ms, major: Semiconductor Engineering, now: "Inter-university Semiconductor Research Center, Seoul National University"}
+  - {name: Insu Sohn, degree: bs, major: Electrical Engineering, now: SK hynix}
+  - {name: Jae-Kyung Kim, degree: bs, major: Chemical and Biomolecular Engineering, now: SK hynix}
+  - {name: Sung-Mo Chai, degree: bs, major: Chemical and Biomolecular Engineering, now: Samsung Electronics}
+  - {name: Dong-Yeop Lee, degree: bs, major: Electronic Engineering, now: LG Uplus}
+  - {name: Dong-Ho Kim, degree: bs, major: Electronic Engineering, now: Korea Institute of Science and Technology (KIST)}
+  - {name: Chan-Ho Hwang, degree: bs, major: Chemical and Biomolecular Engineering, now: Korea Institute of Science and Technology (KIST)}
+  - {name: Jin-Kyung Hwang, degree: bs, major: Electronic Engineering, now: Seoul National University}
+  - {name: Joo Hyun Kim, degree: bs, major: Mechanical Engineering, now: Samsung Electronics}
+  - {name: Hee Young Bae, degree: bs, major: Electronic Engineering, now: DISCO Corporation}
+  - {name: Seon Woo Kim, degree: bs, major: Mechanical Engineering, now: Amkor Technology}
+  - {name: Yu Jin Choi, degree: bs, major: Electrical Engineering, now: SK hynix}
+  - {name: Min Eui Kim, degree: bs, major: Electrical Engineering, now: Samsung Electronics}
+  - {name: Ye Won Jeong, degree: bs, major: Semiconductor Engineering}
+  - {name: Yewon Lee, degree: bs, major: Electrical Engineering}
+  - {name: Jaebeom Yim, degree: bs, major: Mechanical and Automotive Engineering, now: LG Energy Solution}
