@@ -47,11 +47,9 @@ research:
     subtitle: Device Fabrication and 3D NAND Flash
     summary: Fabrication, process integration and modeling of next-generation 3D NAND flash devices.
     description: >-
-      We build and measure memory devices ourselves: ultrathin poly-Si and oxide-semiconductor
-      (IGZO) channel transistors, charge-trap gate stacks and high-k blocking layers are fabricated
-      through deposition, annealing and patterning processes, so that students gain hands-on
-      experience in device fabrication and process integration, the skills most sought after in
-      memory process and device engineering. We link these experiments to the device physics of
+      We fabricate and measure our own memory devices, such as ultrathin poly-Si and IGZO channel
+      transistors and charge-trap gate stacks, giving students hands-on process integration experience
+      valued in memory process and device engineering. We link these experiments to the device physics of
       highly stacked 3D NAND, from cell-to-cell (Z-) interference and program speed to retention
       and cycling reliability, through TCAD, compact and statistical models and machine-learning
       surrogates for design-technology co-optimization (DTCO), grounded in years of industrial NAND

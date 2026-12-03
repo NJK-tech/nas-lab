@@ -12,12 +12,12 @@ members:
   - {name: Donghee Lee, degree: ms, since: "2026.03", major: Semiconductor Engineering, photo: "assets/img/people/7a22bd751173.jpg"}
   - {name: Seokhun Kang, degree: ms, since: "2026.03", major: Semiconductor Engineering, photo: "assets/img/people/6e98067ba3cb.jpg"}
   - {name: Geum-tae Lee, degree: ms, since: "2026.03", major: Semiconductor Engineering, photo: "assets/img/people/c8cdf2eac37b.jpg"}
-  - {name: Mingyu Kim, degree: ms, since: "2026.09", major: Semiconductor Engineering}
-  - {name: Seongjun Oh, degree: ms, since: "2027.03", major: Semiconductor Engineering}
-  - {name: Yegyeong Lim, degree: ms, since: "2027.03", major: Semiconductor Engineering}
-  - {name: Taehwan Kim, degree: ug, since: "2026.03", major: Semiconductor Engineering}
-  - {name: Jaehyun Kim, degree: ug, since: "2026.03", major: Semiconductor Engineering}
-  - {name: Taehyun Lim, degree: ug, since: "2026.03", major: Semiconductor Engineering}
+  - {name: Mingyu Kim, degree: ms, since: "2026.09", major: Semiconductor Engineering, photo: assets/img/people/mingyu-kim.jpg}
+  - {name: Seongjun Oh, degree: ms, since: "2027.03", major: Semiconductor Engineering, photo: assets/img/people/seongjun-oh.jpg}
+  - {name: Yegyeong Lim, degree: ms, since: "2027.03", major: Semiconductor Engineering, photo: assets/img/people/yegyeong-lim.jpg}
+  - {name: Taehwan Kim, degree: ug, since: "2026.03", major: Semiconductor Engineering, photo: assets/img/people/taehwan-kim.jpg}
+  - {name: Jaehyun Kim, degree: ug, since: "2026.03", major: Semiconductor Engineering, photo: assets/img/people/jaehyun-kim.jpg}
+  - {name: Taehyun Lim, degree: ug, since: "2026.03", major: Semiconductor Engineering, photo: assets/img/people/taehyun-lim.jpg}
 
 alumni:
   - {name: Sang Woo Park, degree: ms, major: Semiconductor Engineering, now: Micron, photo: "assets/img/people/436039adf843.jpg"}
