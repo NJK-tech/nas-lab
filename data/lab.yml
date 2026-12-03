@@ -21,7 +21,7 @@ professor:
   email: jkpark1@seoultech.ac.kr
   phone: +82-2-970-9795
   office: "#202, Davinci Hall, SeoulTech"
-  photo: https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20231221142301acb59590-cdc7-4e03-96f9-7bf6ea12e9dd.jpg
+  photo: assets/img/site/0860abe6f381.jpg
   education:
     - {period: "2014", text: "Ph.D., Electrical Engineering, Korea Advanced Institute of Science and Technology (KAIST)"}
     - {period: "2010", text: "M.S., Electrical Engineering, Korea Advanced Institute of Science and Technology (KAIST)"}
@@ -43,7 +43,7 @@ research:
   - id: memory
     title: Memory Devices
     subtitle: 3D NAND Flash
-    image: https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20220513160756fa67ed9e-ed74-4518-b707-8fee898b450e.png
+    image: assets/img/site/a04456fc3ecd.png
     summary: Device physics, modeling and design-technology co-optimization for highly stacked 3D NAND flash.
     description: >-
       We study the device physics that limits highly stacked 3D NAND flash, from cell-to-cell
@@ -58,7 +58,7 @@ research:
   - id: integration
     title: 3D Heterogeneous Integration
     subtitle: Cu Hybrid Bonding
-    image: https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20231221145417ba5eab6b-e82b-4c3a-a1f7-37710f6a71fa.png
+    image: assets/img/site/d3cabc0af48b.png
     summary: Low-temperature Cu/dielectric hybrid bonding for chiplet and high-bandwidth memory stacking.
     description: >-
       We develop low-temperature Cu/dielectric hybrid bonding processes for chiplet and
@@ -72,7 +72,7 @@ research:
   - id: neuromorphic
     title: Ferroelectric and Emerging Devices
     subtitle: Devices for AI Hardware
-    image: https://nas.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/202312211458592f14f49f-081b-47f6-99e5-96c8200797d3.png
+    image: assets/img/site/0095d611b7cc.png
     summary: Ferroelectric and reconfigurable devices that bring memory and logic closer for AI computing.
     description: >-
       We explore ferroelectric field-effect transistors and backside ferroelectric structures as
