@@ -1,5 +1,6 @@
 # 연구과제. 최신이 위로. 원본(국문 과제명·예산 등)은 프로젝트 문서 '연구과제 기록'에 보관.
 # 산학과제는 과제명을 일반화해 표기 (협력사 기술 내용 비공개)
+# hidden: true 는 홈페이지에 표시하지 않음 (기록만 유지)
 # type: education 은 인력양성사업 (Education Programs 로 따로 표시)
 # end 가 지나면 자동으로 Completed 로 분류됨
 - title: Atomistic-to-Device Modeling of Charge Loss in 3D NAND Charge-Trap Layers
@@ -11,10 +12,12 @@
   start: 2027-01-01
   end: 2027-12-31
 - title: Mechanical Reliability Modeling of Hybrid-Bonded Semiconductor Packages
+  hidden: true
   sponsor: Samsung Electronics
   start: 2027-01-01
   end: 2029-12-31
 - title: Quantitative Grain-Boundary Diffusion Modeling of Dual-Layer Passivation for Low-Temperature Die-to-Wafer Cu Hybrid Bonding
+  hidden: true
   sponsor: SeoulTech Research Program
   start: 2026-06-01
   end: 2027-02-28

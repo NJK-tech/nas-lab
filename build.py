@@ -56,9 +56,9 @@ def main():
         presentations=load("presentations"),
         patents=load("patents"),
         books=load("books"),
-        funding_current=[f for f in load("funding") if f.get("type") != "education" and f["end"] >= datetime.date.today()],
-        funding_past=[f for f in load("funding") if f.get("type") != "education" and f["end"] < datetime.date.today()],
-        education=[f for f in load("funding") if f.get("type") == "education"],
+        funding_current=[f for f in [f for f in load("funding") if not f.get("hidden")] if f.get("type") != "education" and f["end"] >= datetime.date.today()],
+        funding_past=[f for f in [f for f in load("funding") if not f.get("hidden")] if f.get("type") != "education" and f["end"] < datetime.date.today()],
+        education=[f for f in [f for f in load("funding") if not f.get("hidden")] if f.get("type") == "education"],
         gallery=sorted(load("gallery"), key=lambda a: str(a["date"]), reverse=True),
     )
 
