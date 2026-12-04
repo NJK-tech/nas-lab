@@ -39,6 +39,7 @@
   start: 2025-07-01
   end: 2029-12-31
 - title: Metal Interface Engineering for Highly Reliable Cu Hybrid Bonding at Low Temperature and Low Pressure
+  hidden: true
   sponsor: SeoulTech Research Program
   start: 2025-05-01
   end: 2026-04-30
