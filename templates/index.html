@@ -1,22 +1,5 @@
 {% extends "base.html" %}
-{% block title %}Home<section class="wrap section">
-  <div class="section-head"><h2>Gallery</h2><a href="gallery.html">All photos →</a></div>
-  <div class="gallery-strip">
-    {% for a in gallery[:4] %}{% if a.images %}<a href="gallery.html#{{ a.id }}"><img src="{{ a.images[0] }}" alt="{{ a.title }}" loading="lazy"><span>{{ a.title }}</span></a>{% endif %}{% endfor %}
-  </div>
-</section>
-
-<section class="glance">
-  <div class="wrap glance-inner">
-    <span>NAS Lab at a glance</span>
-    <span><b>{{ papers | rejectattr("status","equalto","submitted") | list | length }}</b> papers</span>
-    <span><b>{{ presentations | length }}</b> presentations</span>
-    <span><b>{{ patents | length }}</b> patents</span>
-    <span><b>{{ members | length }}</b> members</span>
-    <span><b>{{ alumni | length }}</b> alumni</span>
-  </div>
-</section>
-{% endblock %}
+{% block title %}Home{% endblock %}
 {% block content %}
 <section class="hero">
   <div class="hero-grid" aria-hidden="true"></div>
