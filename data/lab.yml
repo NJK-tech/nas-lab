@@ -3,7 +3,7 @@ short_name: NAS Lab
 analytics_id: G-QXEP68SDPP   # Google Analytics 4 측정 ID
 site_url: https://nas.seoultech.ac.kr/   # 검색엔진(sitemap·canonical)용 주소
 google_verification: ""   # Google Search Console HTML 태그 값
-naver_verification: ""    # 네이버 서치어드바이저 HTML 태그 값
+naver_verification: "dd39f4abeb635abf708c883be449cb1bccaf80f6"    # 네이버 서치어드바이저 HTML 태그 값
 name_ko: 나노인공지능반도체연구실
 university: Seoul National University of Science and Technology (SeoulTech)
 department: Department of Semiconductor Engineering
