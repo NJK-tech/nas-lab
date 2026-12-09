@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Page not found{% endblock %}
+{% block content %}
+<section class="wrap section">
+    <h1>Page not found</h1>
+    <p>This page has moved. The lab homepage was renewed in December 2026. You will be taken to the home page shortly.</p>
+    <p><a href="/">Go to the home page →</a> · <a href="/publications.html">Publications</a> · <a href="/people.html">People</a></p>
+</section>
+<script>
+  // Old school-site links (e.g. /subList/...) go to the matching new page.
+  (function () {
+    var p = location.pathname;
+    var dest = "/";
+    if (/20000005983/.test(p)) dest = "/publications.html";
+    setTimeout(function () { location.replace(dest); }, 2500);
+  })();
+</script>
+{% endblock %}

@@ -2,9 +2,20 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+{% if page == "404" %}<base href="/">{% endif %}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% block title %}{{ lab.name }}{% endblock %} | {{ lab.university }}</title>
 <meta name="description" content="{{ lab.intro }}">
+<meta name="keywords" content="나노인공지능반도체연구실, 서울과학기술대학교, 박종경, NAS Lab, SeoulTech, 3D NAND, hybrid bonding, 반도체, 대학원 모집">
+{% if lab.site_url %}<link rel="canonical" href="{{ lab.site_url }}{% if page != 'index' and page != '404' %}{{ page }}.html{% endif %}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ lab.name }}">
+<meta property="og:title" content="{{ lab.name }} | {{ lab.university }}">
+<meta property="og:description" content="{{ lab.intro }}">
+<meta property="og:url" content="{{ lab.site_url }}{% if page != 'index' and page != '404' %}{{ page }}.html{% endif %}">
+<meta property="og:image" content="{{ lab.site_url }}assets/img/site/a04456fc3ecd.png">{% endif %}
+{% if lab.google_verification %}<meta name="google-site-verification" content="{{ lab.google_verification }}">{% endif %}
+{% if lab.naver_verification %}<meta name="naver-site-verification" content="{{ lab.naver_verification }}">{% endif %}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Inter:wght@400;500;600&family=Noto+Sans+KR:wght@400;500&display=swap" rel="stylesheet">

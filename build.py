@@ -74,6 +74,23 @@ def main():
     for page in PAGES:
         html = env.get_template(f"{page}.html").render(page=page, **ctx)
         (OUT / f"{page}.html").write_text(html, encoding="utf-8")
+    # 404 page (GitHub Pages serves it for unknown paths, e.g. old /subList/... links)
+    (OUT / "404.html").write_text(env.get_template("404.html").render(page="404", **ctx), encoding="utf-8")
+
+    # Search engine files
+    base = lab.get("site_url", "").rstrip("/")
+    if base:
+        today = datetime.date.today().isoformat()
+        urls = "".join(
+            f"  <url><loc>{base}/{'' if p == 'index' else p + '.html'}</loc><lastmod>{today}</lastmod></url>\n"
+            for p in PAGES
+        )
+        (OUT / "sitemap.xml").write_text(
+            '<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "</urlset>\n",
+            encoding="utf-8",
+        )
+        (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n", encoding="utf-8")
     print(f"Built {len(PAGES)} pages -> {OUT}")
 
 
