@@ -1,6 +1,18 @@
 # 학술지·학회 논문. 최신이 위로.
 # 형식: 저자 전체 이름(교신저자 *), 논문 제목, 학술지 전체 이름, 권·호·쪽, 발행 월·연도, DOI
 # status: submitted(투고 중, 제목만 표시) | accepted(게재 승인) | 생략(게재 완료)
+- year: 2027
+  status: accepted
+  authors: Taehun Jeon and Jong Kyung Park*
+  title: Plasma-Free Thermal Atomic Layer Deposited Ru Passivation at 140 °C for Robust Cu–Cu Bonding
+  venue: IEEE 77th Electronic Components and Technology Conference (ECTC)
+  details: Denver, CO, USA, Jun. 2027 (oral presentation)
+- year: 2027
+  status: accepted
+  authors: Seongyong Cho and Jong Kyung Park*
+  title: All-Electrical Extraction of Contact Resistivity and Misalignment for Multi-Tier Hybrid Bonding
+  venue: IEEE 77th Electronic Components and Technology Conference (ECTC)
+  details: Denver, CO, USA, Jun. 2027 (interactive presentation)
 - year: 2026
   status: submitted
   title: Cycling-Robust Horizontal Channel Flash for Highly Stacked 3D NAND in Write-Intensive AI Workloads
