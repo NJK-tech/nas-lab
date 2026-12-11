@@ -203,3 +203,9 @@ ol.patents .pub{border-top:1px solid var(--line);padding:14px 0}
 .alum-now{display:inline-block;margin-top:4px;font-size:.8rem;font-weight:600;color:var(--deep)}
 @media (max-width:700px){.people-grid{grid-template-columns:1fr}.portrait{width:80px;height:100px}}
 .privacy{display:inline-block;margin-top:6px;font-size:.75rem;color:#8a90a0}
+/* team groups */
+.team-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:36px;border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:14px}
+.team-head .group-title{margin:0;font-size:1.25rem}
+.team-sub{margin:0;color:var(--mute);font-size:.9rem}
+.person.lead{border-color:var(--ink)}
+.role-badge{display:table;margin-bottom:4px;padding:2px 8px;border-radius:999px;background:var(--ink);color:var(--paper);font:500 .7rem var(--mono);letter-spacing:.02em}

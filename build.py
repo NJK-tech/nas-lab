@@ -50,6 +50,7 @@ def main():
         lab=lab,
         today_ym=datetime.date.today().strftime("%Y.%m"),
         members=people.get("members", []),
+        teams=people.get("teams", []),
         alumni=people.get("alumni", []),
         news=sorted(load("news"), key=lambda n: str(n["date"]), reverse=True),
         papers=load("papers"),
