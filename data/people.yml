@@ -9,7 +9,7 @@ teams:
 
 members:
   - {name: Hyun Seo Yoon, team: memory, leader: true, role: "Team Leader · Lab Manager", degree: phd, since: "2024.03", major: Semiconductor Engineering, photo: "assets/img/people/187127d58924.jpg"}
-  - {name: Tony Ahn, degree: phd, since: "2025.09", major: Semiconductor Engineering}
+  - {name: Tony Ahn, team: memory, degree: phd, since: "2025.09", major: Semiconductor Engineering}
   - {name: Taehun Jeon, team: integration, leader: true, role: "Team Leader", degree: ms, since: "2025.09", major: Semiconductor Engineering, photo: "assets/img/people/13966eda262b.jpg"}
   - {name: Seah Min, team: memory, degree: ms, since: "2026.03", major: Semiconductor Engineering, photo: "assets/img/people/2590ecbf62b3.jpg"}
   - {name: Hyeonjae Jeon, team: integration, degree: ms, since: "2026.03", major: Semiconductor Engineering, photo: "assets/img/people/c1b22cc81697.jpg"}
