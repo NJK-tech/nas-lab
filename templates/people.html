@@ -35,9 +35,10 @@
     <div class="person{% if m.leader %} lead{% endif %}">
       {% if m.photo %}<img class="portrait" src="{{ m.photo }}" alt="{{ m.name }}" loading="lazy">{% else %}<div class="portrait empty" aria-hidden="true">{{ m.name.split()[0][0] }}{{ m.name.split()[-1][0] }}</div>{% endif %}
       <div>
-        {% if m.role %}<span class="role-badge">{{ m.role }}</span>{% endif %}
+        {% if m.role %}<div class="role-badges">{% for r in ([m.role] if m.role is string else m.role) %}<span class="role-badge">{{ r }}</span>{% endfor %}</div>{% endif %}
         <b>{{ m.name }}</b>
         <small>{{ m.field or fields.get(m.team) or m.major }}{% if m.since %} · {{ "joining" if m.since > today_ym else "since" }} {{ m.since }}{% endif %}</small>
+        {% if m.email %}<a class="person-email" href="mailto:{{ m.email }}">{{ m.email }}</a>{% endif %}
       </div>
     </div>
     {% endfor %}
