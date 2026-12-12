@@ -22,39 +22,28 @@
   </div>
 </section>
 
-{% set groups = [("phd","Ph.D."),("ms","M.S."),("bsms","B.S./M.S."),("ug","Undergraduate Researcher")] %}
-{% macro person(m) %}
+{% set fields = {} %}{% for t in teams %}{% set _ = fields.update({t.id: t.field}) %}{% endfor %}
+{% set groups = [("phd","Ph.D. Students"),("ms","M.S. Students"),("bsms","Integrated B.S./M.S. Students"),("ug","Undergraduate Researchers")] %}
+<section class="wrap section">
+  <h2>Members</h2>
+  {% for key, label in groups %}
+  {% set g = members | selectattr("degree","equalto",key) | list %}
+  {% if g %}
+  <h3 class="group-title">{{ label }} <span>{{ g | length }}</span></h3>
+  <div class="people-grid">
+    {% for m in g %}
     <div class="person{% if m.leader %} lead{% endif %}">
       {% if m.photo %}<img class="portrait" src="{{ m.photo }}" alt="{{ m.name }}" loading="lazy">{% else %}<div class="portrait empty" aria-hidden="true">{{ m.name.split()[0][0] }}{{ m.name.split()[-1][0] }}</div>{% endif %}
       <div>
         {% if m.role %}<span class="role-badge">{{ m.role }}</span>{% endif %}
         <b>{{ m.name }}</b>
-        <small>{% for k, l in groups if k == m.degree %}{{ l }}{% endfor %} · {{ m.major }}{% if m.since %} · {{ "joining" if m.since > today_ym else "since" }} {{ m.since }}{% endif %}</small>
+        <small>{{ m.field or fields.get(m.team) or m.major }}{% if m.since %} · {{ "joining" if m.since > today_ym else "since" }} {{ m.since }}{% endif %}</small>
       </div>
     </div>
-{% endmacro %}
-<section class="wrap section">
-  <h2>Members</h2>
-  {% for t in teams %}
-  {% set g = members | selectattr("team","equalto",t.id) | list %}
-  {% if g %}
-  <div class="team-head">
-    <h3 class="group-title">{{ t.name }} <span>{{ g | length }}</span></h3>
-    {% if t.subtitle %}<p class="team-sub">{{ t.subtitle }}</p>{% endif %}
-  </div>
-  <div class="people-grid">
-    {% for m in g | selectattr("leader") %}{{ person(m) }}{% endfor %}
-    {% for key, label in groups %}{% for m in g if m.degree == key and not m.leader %}{{ person(m) }}{% endfor %}{% endfor %}
+    {% endfor %}
   </div>
   {% endif %}
   {% endfor %}
-  {% set rest = members | rejectattr("team") | list %}
-  {% if rest %}
-  <h3 class="group-title">{{ "Other Members" if teams else "Members" }} <span>{{ rest | length }}</span></h3>
-  <div class="people-grid">
-    {% for key, label in groups %}{% for m in rest if m.degree == key %}{{ person(m) }}{% endfor %}{% endfor %}
-  </div>
-  {% endif %}
 </section>
 
 <section class="wrap section">

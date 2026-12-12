@@ -2,10 +2,11 @@
 # 졸업하면 members 에서 지우고 alumni 에 추가합니다. graduated: "YYYY.MM" 에 졸업(또는 연구실 활동 종료) 연월
 # 사진: assets/img/people/ 에 파일을 넣고 photo: assets/img/people/파일명.jpg 를 적습니다. 없으면 이니셜이 표시됩니다.
 # 외부 공개를 원하지 않는 구성원은 목록에 넣지 않습니다.
-# 팀: team 에 아래 teams 의 id(memory | integration)를 적습니다. 팀리더는 leader: true, 표시할 직책은 role 에 적습니다.
+# 팀: team 에 아래 teams 의 id(memory | integration)를 적으면 이름 아래에 그 팀의 field(연구 분야)가 표시됩니다.
+# 학생별로 다르게 쓰려면 구성원에 field: 를 직접 적습니다. 팀리더는 leader: true, 표시할 직책은 role 에 적습니다.
 teams:
-  - {id: memory, name: 3D Memory, subtitle: Devices}
-  - {id: integration, name: 3D Integration, subtitle: "Hybrid Bonding & Packaging"}
+  - {id: memory, name: 3D Memory, field: 3D Memory Devices}
+  - {id: integration, name: 3D Integration, field: "Hybrid Bonding & 3D Integration"}
 
 members:
   - {name: Hyun Seo Yoon, team: memory, leader: true, role: "Team Leader · Lab Manager", degree: phd, since: "2024.03", major: Semiconductor Engineering, photo: "assets/img/people/187127d58924.jpg"}
