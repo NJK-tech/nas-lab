@@ -73,7 +73,7 @@ def structured_data(lab):
         ],
     }
     if lab.get("same_as"):
-        person["sameAs"] = lab["same_as"]
+        person["sameAs"] = [x["url"] for x in lab["same_as"]]
     org = {
         "@type": "ResearchOrganization",
         "@id": base + "#lab",

@@ -17,7 +17,10 @@ intro_ko: >-
   서울과학기술대학교 반도체공학과 나노인공지능반도체연구실(박종경 교수)은 3차원 메모리 소자(3D NAND)와
   하이브리드 본딩 기반 3차원 이종집적 등 차세대 인공지능 반도체의 공정·소자·구조를 연구합니다.
   석사·박사과정 대학원생과 학부연구생을 모집합니다.
-same_as: []   # 검색엔진 구조화 데이터용 교수 프로필 주소 (예: Google Scholar, ORCID, 학교 교수 소개 페이지)
+same_as:   # 교수 프로필 주소 — People 페이지 링크와 검색엔진 구조화 데이터에 함께 쓰임
+  - {name: Google Scholar, url: "https://scholar.google.com/citations?user=xaKGxX8AAAAJ"}
+  - {name: ORCID, url: "https://orcid.org/0009-0007-4623-1903"}
+  - {name: Scopus, url: "https://www.scopus.com/authid/detail.uri?authorId=35620840200"}
 recruiting: >-
   We are looking for motivated undergraduate students, graduate students
   (M.S./Ph.D.), and postdoctoral researchers. If you are interested, please

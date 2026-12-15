@@ -12,6 +12,7 @@
     <h2>{{ p.name }} <span class="ko">{{ p.name_ko }}</span></h2>
     <p class="pi-title">{{ p.title }}, {{ lab.department }}</p>
     <p class="pi-contact"><a href="mailto:{{ p.email }}">{{ p.email }}</a> · {{ p.phone }} · {{ p.office }}</p>
+    {% if lab.same_as %}<p class="pi-contact">{% for x in lab.same_as %}<a href="{{ x.url }}" target="_blank" rel="noopener me">{{ x.name }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
     <div class="cv">
       {% for label, rows in [("Education", p.education), ("Career", p.career), ("Professional activities", p.activities)] %}
       <div>
