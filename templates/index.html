@@ -9,7 +9,8 @@
     <p class="eyebrow">{{ lab.department }} · SeoulTech</p>
     <h1>{{ lab.tagline }}</h1>
     <p class="lede">{{ lab.intro }}</p>
-    {% if lab.intro_ko %}<p class="lede-ko" lang="ko">{{ lab.intro_ko }}</p>{% endif %}
+    {% if lab.intro_ko %}<p class="lede-ko" lang="ko">{{ lab.intro_ko }}</p>
+    <p class="lede-ko topic-links" lang="ko">{% for t in topics %}<a href="{{ t.slug }}.html">{{ t.title }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
     <div class="hero-actions">
       <a class="btn primary" href="research.html">Our research</a>
       <a class="btn" href="contact.html">Join us</a>

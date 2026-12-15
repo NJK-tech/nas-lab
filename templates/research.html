@@ -10,6 +10,7 @@
     <p class="card-sub">{{ r.subtitle }}</p>
     <p class="research-desc">{{ r.description }}</p>
     <ul class="keywords">{% for k in r.keywords %}<li>{{ k }}</li>{% endfor %}</ul>
+    {% for t in topics if t.research_id == r.id %}<p class="topic-link" lang="ko"><a href="{{ t.slug }}.html">한국어 소개: {{ t.title }} →</a></p>{% endfor %}
   </div>
   <figure class="research-figure"><img src="{{ r.image }}" alt="{{ r.title }}" loading="lazy"></figure>
 </section>
