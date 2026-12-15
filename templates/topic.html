@@ -10,7 +10,7 @@
     {% if loop.first %}{% for b in s.body %}<p class="research-desc">{{ b }}</p>{% endfor %}
     {% else %}<ul class="topic-list">{% for b in s.body %}<li>{{ b }}</li>{% endfor %}</ul>{% endif %}
     {% endfor %}
-    <ul class="keywords">{% for k in r.keywords %}<li>{{ k }}</li>{% endfor %}</ul>
+    <ul class="keywords">{% for k in (t.keywords or r.keywords) %}<li>{{ k }}</li>{% endfor %}</ul>
   </div>
   <figure class="research-figure"><img src="{{ r.image }}" alt="{{ t.title }} — {{ r.title }}" loading="lazy"></figure>
 </section>

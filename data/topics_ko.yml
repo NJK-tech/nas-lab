@@ -40,16 +40,16 @@
 - slug: ferroelectric-devices
   research_id: neuromorphic
   title: 강유전체·차세대 인공지능 반도체 소자 연구
-  subtitle: FeFET · 강유전체 메모리 · 재구성 가능 소자 · 다치 논리
-  description: 서울과학기술대학교 나노인공지능반도체연구실의 강유전체 전계효과 트랜지스터(FeFET)와 차세대 인공지능 반도체 소자 연구. 읽기 교란 없는 메모리 배열, 재구성 가능한 3진 논리 FinFET 등 메모리와 논리를 융합한 소자를 연구합니다.
+  subtitle: FeFET · 강유전체 메모리 · 인공지능 하드웨어
+  description: 서울과학기술대학교 나노인공지능반도체연구실의 강유전체 전계효과 트랜지스터(FeFET)와 차세대 인공지능 반도체 소자 연구. 읽기 교란 없는 메모리 배열과 메모리 창이 넓은 전하 트랩 플래시 등 인공지능 하드웨어용 메모리 소자를 연구합니다.
   sections:
     - heading: 무엇을 연구하나요
       body:
         - 인공지능 연산은 메모리와 연산 장치 사이에 데이터를 많이 주고받아야 해서 에너지 소모가 큽니다. 메모리와 논리 기능을 한 소자 안에 가깝게 두면 이 부담을 줄일 수 있습니다.
         - 우리 연구실은 강유전체 전계효과 트랜지스터(Ferroelectric Field-Effect Transistor, FeFET)와 후면 강유전체 구조를 인공지능 반도체의 기본 소자로 연구합니다. 읽기가 많은 추론 작업을 위한 읽기 교란 없는 메모리 배열, 전하 트랩 플래시의 메모리 창(memory window) 확대가 목표입니다.
-        - 비휘발성 3진(ternary) 동작이 가능한 FinFET처럼 메모리와 논리 기능을 합친 재구성 가능·다치(multi-valued) 논리 소자도 연구합니다.
     - heading: 이런 학생에게 맞습니다
       body:
         - 새로운 소자 구조를 제안하고 시뮬레이션으로 검증하는 연구에 관심이 있는 학생
         - 인공지능 하드웨어, 뉴로모픽 컴퓨팅, 차세대 메모리에 관심이 있는 학생
-  paper_match: "Ferroelectric|FeFET|BF-FET|BF-CTF|Ternary|Reconfigur"
+  keywords: [FeFET, Ferroelectric memory, Backside ferroelectric, Charge-trap flash, Neuromorphic computing]
+  paper_match: "Ferroelectric|FeFET|BF-FET|BF-CTF"
