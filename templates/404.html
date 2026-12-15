@@ -1,6 +1,15 @@
 {% extends "base.html" %}
 {% block title %}Page not found{% endblock %}
 {% block content %}
+<script>
+  // Old school-site addresses (e.g. /index.do from the department homepage, /subList/...) go straight to the new page.
+  (function () {
+    var p = location.pathname;
+    if (/\.do$|\/subList\/|\/sub\//i.test(p)) {
+      location.replace(/20000005983/.test(p) ? "/publications.html" : "/");
+    }
+  })();
+</script>
 <section class="wrap section">
     <h1>Page not found</h1>
     <p>This page has moved. The lab homepage was renewed in December 2026. You will be taken to the home page shortly.</p>
