@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}{{ t.title }}{% endblock %}
+{% block description %}{{ t.description }}{% endblock %}
+{% block content %}
+<section class="page-head wrap" lang="ko"><p class="eyebrow"><a href="research.html">Research</a> · {{ r.title }}</p><h1>{{ t.title }}</h1><p class="lede">{{ t.subtitle }}</p></section>
+<section class="wrap section research-block topic-ko" lang="ko">
+  <div class="research-text">
+    {% for s in t.sections %}
+    <h2>{{ s.heading }}</h2>
+    {% if loop.first %}{% for b in s.body %}<p class="research-desc">{{ b }}</p>{% endfor %}
+    {% else %}<ul class="topic-list">{% for b in s.body %}<li>{{ b }}</li>{% endfor %}</ul>{% endif %}
+    {% endfor %}
+    <ul class="keywords">{% for k in r.keywords %}<li>{{ k }}</li>{% endfor %}</ul>
+  </div>
+  <figure class="research-figure"><img src="{{ r.image }}" alt="{{ t.title }} — {{ r.title }}" loading="lazy"></figure>
+</section>
+{% if t.papers %}
+<section class="wrap section" lang="ko">
+  <h2>관련 논문</h2>
+  <ul class="pub-list">
+    {% for x in t.papers %}<li><p class="pub-title">{% if x.doi %}<a href="https://doi.org/{{ x.doi }}" target="_blank" rel="noopener">{{ x.title }}</a>{% else %}{{ x.title }}{% endif %}</p><p class="pub-venue"><em>{{ x.venue }}</em>, {{ x.year }}{% if x.status == "accepted" %} (accepted){% endif %}</p></li>{% endfor %}
+  </ul>
+  <p><a href="publications.html">전체 논문 보기 →</a></p>
+</section>
+{% endif %}
+<section class="wrap section recruit-inline" lang="ko">
+  <h2>대학원생·학부연구생 모집</h2>
+  <p>{{ lab.name_ko }}은 석사·박사과정 대학원생과 학부연구생을 모집합니다. 관심 있는 학생은 박종경 교수(<a href="mailto:{{ lab.professor.email }}">{{ lab.professor.email }}</a>)에게 연락해 주세요.</p>
+  <p class="topic-other">다른 연구 주제: {% for o in topics if o.slug != t.slug %}<a href="{{ o.slug }}.html">{{ o.title }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+</section>
+{% endblock %}

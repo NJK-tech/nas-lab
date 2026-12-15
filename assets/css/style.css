@@ -213,3 +213,9 @@ ol.patents .pub{border-top:1px solid var(--line);padding:14px 0}
 .role-badge{display:inline-block;padding:2px 8px;border-radius:999px;background:var(--ink);color:var(--paper);font:500 .7rem var(--mono);letter-spacing:.02em}
 .person-email{display:block;margin-top:2px;font-size:.78rem;color:var(--mute);word-break:break-all}
 .person-email:hover{color:var(--ink)}
+.hero .topic-links a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.topic-link{margin-top:12px;font-weight:500}
+.topic-ko,.recruit-inline{word-break:keep-all}
+.topic-list{padding-left:1.2em;color:var(--ink-2)}
+.topic-list li{margin:.35em 0}
+.topic-other{color:var(--mute);font-size:.92rem}
