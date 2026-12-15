@@ -52,4 +52,4 @@
       body:
         - 새로운 소자 구조를 제안하고 시뮬레이션으로 검증하는 연구에 관심이 있는 학생
         - 인공지능 하드웨어, 뉴로모픽 컴퓨팅, 차세대 메모리에 관심이 있는 학생
-  paper_match: "Ferroelectric|FeFET|BF-FET|BF-CTF|Ternary|FinFET|Reconfigur"
+  paper_match: "Ferroelectric|FeFET|BF-FET|BF-CTF|Ternary|Reconfigur"
