@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% block title %}Publications{% endblock %}
+{% block description %}Journal papers, conference presentations, patents and books by Prof. Jong Kyung Park (박종경) and the Nano-AI Semiconductor Laboratory (NAS Lab), SeoulTech.{% endblock %}
 {% macro entry(x) %}
 <li class="pub" data-search="{{ (x.title ~ ' ' ~ (x.authors or '') ~ ' ' ~ (x.venue or '')) | lower }}">
   <p class="pub-title">{{ x.title }}{% if x.status %} <span class="tag {{ x.status }}">{{ x.status | capitalize }}</span>{% endif %}</p>

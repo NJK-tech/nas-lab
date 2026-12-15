@@ -43,6 +43,7 @@ h3{font-size:1.15rem}
 .hero-inner{position:relative}
 .hero h1{max-width:18ch;color:#fff}
 .hero .lede{color:#e8f0f4}
+.hero .lede-ko{color:#c9d6dd;font-size:.95rem;max-width:62ch;margin:.25rem 0 0;font-family:"Noto Sans KR",sans-serif;word-break:keep-all}
 .hero .eyebrow{color:#fff;opacity:.85}
 .hero-actions{display:flex;gap:12px;margin:28px 0 48px}
 .btn{display:inline-block;padding:11px 20px;border-radius:999px;border:1px solid currentColor;text-decoration:none;font-weight:500}

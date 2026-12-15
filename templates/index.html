@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% block title %}Home{% endblock %}
+{% block description %}{{ lab.intro_ko }}{% endblock %}
 {% block content %}
 <section class="hero">
   <div class="hero-grid" aria-hidden="true"></div>
@@ -8,6 +9,7 @@
     <p class="eyebrow">{{ lab.department }} · SeoulTech</p>
     <h1>{{ lab.tagline }}</h1>
     <p class="lede">{{ lab.intro }}</p>
+    {% if lab.intro_ko %}<p class="lede-ko" lang="ko">{{ lab.intro_ko }}</p>{% endif %}
     <div class="hero-actions">
       <a class="btn primary" href="research.html">Our research</a>
       <a class="btn" href="contact.html">Join us</a>

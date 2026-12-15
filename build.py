@@ -3,6 +3,7 @@
 data/*.yml (content) + templates/*.html (layout) -> _site/ (static website)
 Usage: python build.py
 """
+import json
 import re
 import datetime
 import shutil
@@ -39,6 +40,69 @@ def by_year(items):
     return groups
 
 
+def structured_data(lab):
+    """schema.org JSON-LD for search engines (lab, university, professor, website)."""
+    base = lab.get("site_url", "")
+    prof = lab.get("professor", {})
+    university = {
+        "@type": "CollegeOrUniversity",
+        "name": lab["university"],
+        "alternateName": ["SeoulTech", "서울과학기술대학교"],
+        "url": "https://www.seoultech.ac.kr/",
+    }
+    address = {
+        "@type": "PostalAddress",
+        "streetAddress": "232 Gongneung-ro, Nowon-gu",
+        "addressLocality": "Seoul",
+        "postalCode": "01811",
+        "addressCountry": "KR",
+    }
+    person = {
+        "@type": "Person",
+        "@id": base + "people.html#pi",
+        "name": prof.get("name"),
+        "alternateName": prof.get("name_ko"),
+        "jobTitle": prof.get("title"),
+        "email": "mailto:" + prof.get("email", ""),
+        "image": base + prof.get("photo", ""),
+        "url": base + "people.html",
+        "worksFor": university,
+        "alumniOf": [
+            {"@type": "CollegeOrUniversity", "name": "Korea Advanced Institute of Science and Technology (KAIST)"},
+            {"@type": "CollegeOrUniversity", "name": "Yonsei University"},
+        ],
+    }
+    if lab.get("same_as"):
+        person["sameAs"] = lab["same_as"]
+    org = {
+        "@type": "ResearchOrganization",
+        "@id": base + "#lab",
+        "name": lab["name"],
+        "alternateName": [lab.get("short_name"), lab.get("name_ko")],
+        "description": lab.get("intro"),
+        "url": base,
+        "logo": base + "assets/img/logo.svg",
+        "email": "mailto:" + prof.get("email", ""),
+        "address": address,
+        "parentOrganization": university,
+        "founder": {"@id": person["@id"]},
+        "employee": {"@id": person["@id"]},
+        "knowsAbout": sorted({k for r in lab.get("research", []) for k in r.get("keywords", [])}),
+    }
+    website = {
+        "@type": "WebSite",
+        "@id": base + "#website",
+        "name": lab.get("short_name"),
+        "alternateName": [lab["name"], lab.get("name_ko")],
+        "url": base,
+        "inLanguage": ["en", "ko"],
+        "publisher": {"@id": org["@id"]},
+    }
+    data = {"@context": "https://schema.org", "@graph": [website, org, person]}
+    # "</" must not appear inside a <script> block
+    return Markup(json.dumps(data, ensure_ascii=False, indent=1).replace("</", "<\\/"))
+
+
 def main():
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=True)
     env.filters["pi"] = highlight_pi
@@ -48,6 +112,7 @@ def main():
     people = load("people")
     ctx = dict(
         lab=lab,
+        jsonld=structured_data(lab) if lab.get("site_url") else "",
         today_ym=datetime.date.today().strftime("%Y.%m"),
         members=people.get("members", []),
         teams=people.get("teams", []),
