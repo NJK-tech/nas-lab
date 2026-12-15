@@ -47,10 +47,10 @@
   images:
   - assets/img/gallery/fbf5e1285675.jpg
   - assets/img/gallery/fb081350131c.jpg
-  - assets/img/gallery/be7618a38d3c.png
-  - assets/img/gallery/c4d9f80d45fc.png
-  - assets/img/gallery/896156c52312.png
-  - assets/img/gallery/f79cbcb0f960.png
+  - assets/img/gallery/be7618a38d3c.jpg
+  - assets/img/gallery/c4d9f80d45fc.jpg
+  - assets/img/gallery/896156c52312.jpg
+  - assets/img/gallery/f79cbcb0f960.jpg
 - id: birthday-2024
   date: '2024-09-11'
   title: Celebrating Prof. Park's birthday
@@ -79,7 +79,7 @@
   title: International Symposium on Microelectronics and Packaging (ISMP 2023)
   images:
   - assets/img/gallery/3eb85b12ec77.jpg
-  - assets/img/gallery/80de12cc743e.png
+  - assets/img/gallery/80de12cc743e.jpg
 - id: ieie-2023
   date: '2023-06-29'
   title: IEIE Summer Conference 2023
