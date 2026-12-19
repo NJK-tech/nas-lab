@@ -1,4 +1,7 @@
 # 최신 소식이 위로 오도록 추가합니다. date: YYYY-MM-DD
+- date: 2026-12-19
+  title: Paper accepted at IEEE IRPS 2027
+  body: "Our paper, \"Low Interface-Trap Sensitivity of Horizontal Channel Flash Turns Current Penalty into Cycling Tolerance,\" has been accepted for poster presentation at the 2027 IEEE International Reliability Physics Symposium (IRPS 2027), to be held in San Diego, California, March 21–25, 2027. Using TCAD calibrated to measured 3D NAND cycling data, Seah Min and Hyeon Seo Yun show that horizontal channel flash is less sensitive to cycling-induced interface traps than gate-all-around 3D NAND, in collaboration with SK hynix. Congratulations!"
 - date: 2026-12-10
   title: Two papers accepted at IEEE ECTC 2027
   body: "Two papers from our lab have been accepted at the IEEE 77th Electronic Components and Technology Conference (ECTC 2027), to be held in Denver, Colorado, June 1–4, 2027. Taehun Jeon will give an oral presentation on plasma-free thermal atomic layer deposited Ru passivation at 140 °C for robust Cu–Cu bonding (Session 17, Emerging Materials and Process Integration for Hybrid Bonding), and Seongyong Cho will give an interactive presentation on all-electrical extraction of contact resistivity and misalignment for multi-tier hybrid bonding (Session 39). Congratulations!"
