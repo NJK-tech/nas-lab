@@ -1,4 +1,7 @@
 # 최신 소식이 위로 오도록 추가합니다. date: YYYY-MM-DD
+- date: 2026-12-21
+  title: Ten presentations at KCS 2027
+  body: "Our lab will give ten presentations, six oral and four poster, at the 34th Korean Conference on Semiconductors (KCS 2027), to be held in Gangneung, Korea, January 26–29, 2027. The talks and posters cover 3D NAND flash memory reliability and modeling, Cu–Cu and hybrid bonding processes, and two undergraduate research projects. Congratulations!"
 - date: 2026-12-19
   title: Paper accepted at IEEE IRPS 2027
   body: "Our paper, \"Low Interface-Trap Sensitivity of Horizontal Channel Flash Turns Current Penalty into Cycling Tolerance,\" has been accepted at the 2027 IEEE International Reliability Physics Symposium (IRPS 2027), to be held in San Diego, California, March 21–25, 2027. Using TCAD calibrated to measured 3D NAND cycling data, Seah Min and Hyeon Seo Yun show that horizontal channel flash is less sensitive to cycling-induced interface traps than gate-all-around 3D NAND, in collaboration with SK hynix. Congratulations!"
