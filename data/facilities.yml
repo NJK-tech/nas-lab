@@ -11,7 +11,6 @@ lab_owned:
   - {name: Flip-Chip Bonder, model: "SET ACCURA 100", use: "Die-to-die and die-to-wafer bonding"}
   - {name: TCAD, model: "Synopsys Sentaurus (10 licenses)", use: "Device and process simulation; reference-structure data generation (structure, pattern and temperature sweeps)"}
   - {name: Computation Server, model: "Dell Precision 7960 Tower — Intel Xeon w9-3475X (36 cores, 72 threads), 192 GB DDR5, NVIDIA RTX A5000 24 GB, 2 TB SSD + 2 × 12 TB HDD", use: "TCAD and single-cell numerical simulator development"}
-lab_photo: {src: assets/img/site/flip-chip-bonder.jpg, caption: "Flip-chip bonder (SET ACCURA 100)"}
 sfab:
   location: "S-FAB Center (Next-Generation Semiconductor Center), Seoul Technopark 1F, SeoulTech"
   url: "https://seoultechlab.kr/LabInfo.asp?LabID=100"
