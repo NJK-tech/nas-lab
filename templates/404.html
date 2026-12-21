@@ -4,9 +4,16 @@
 <script>
   // Old school-site addresses (e.g. /index.do from the department homepage, /subList/...) go straight to the new page.
   (function () {
+    // Old school-site menu id -> new page. Unknown ids go to the home page.
+    // Only ids confirmed from the old site are listed; add more as they are confirmed.
+    var OLD = {
+      "20000005983": "/publications.html"
+    };
     var p = location.pathname;
+    var m = p.match(/(\d{8,})/);
+    window.__nasDest = (m && OLD[m[1]]) || "/";
     if (/\.do$|\/subList\/|\/sub\//i.test(p)) {
-      location.replace(/20000005983/.test(p) ? "/publications.html" : "/");
+      location.replace(window.__nasDest);
     }
   })();
 </script>
@@ -18,10 +25,7 @@
 <script>
   // Old school-site links (e.g. /subList/...) go to the matching new page.
   (function () {
-    var p = location.pathname;
-    var dest = "/";
-    if (/20000005983/.test(p)) dest = "/publications.html";
-    setTimeout(function () { location.replace(dest); }, 2500);
+    setTimeout(function () { location.replace(window.__nasDest || "/"); }, 2500);
   })();
 </script>
 {% endblock %}

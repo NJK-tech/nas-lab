@@ -31,7 +31,8 @@
 <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/css/style.css">
 {% if lab.analytics_id %}<script async src="https://www.googletagmanager.com/gtag/js?id={{ lab.analytics_id }}"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','{{ lab.analytics_id }}');</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','{{ lab.analytics_id }}');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="mailto:"]');if(a){gtag('event','contact_email_click',{page_name:'{{ page }}'});}});</script>
 {% endif %}</head>
 <body class="page-{{ page }}">
 <header class="site-header">
@@ -43,7 +44,7 @@
     <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menu">
     <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span></label>
     <nav class="site-nav">
-      {% for p, label in [("people","People"),("research","Research"),("funding","Funding"),("publications","Publications"),("news","News"),("gallery","Gallery"),("contact","Contact")] %}
+      {% for p, label in [("people","People"),("research","Research"),("funding","Funding"),("publications","Publications"),("news","News"),("gallery","Gallery"),("contact","Contact"),("join","Join us")] %}
       <a href="{{ p }}.html"{% if page == p %} class="active"{% endif %}>{{ label }}</a>
       {% endfor %}
     </nav>
