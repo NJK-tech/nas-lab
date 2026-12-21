@@ -44,7 +44,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menu">
     <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span></label>
     <nav class="site-nav">
-      {% for p, label in [("people","People"),("research","Research"),("funding","Funding"),("publications","Publications"),("news","News"),("gallery","Gallery"),("contact","Contact"),("join","Join us")] %}
+      {% for p, label in [("people","People"),("research","Research"),("facilities","Facilities"),("funding","Funding"),("publications","Publications"),("news","News"),("gallery","Gallery"),("contact","Contact"),("join","Join us")] %}
       <a href="{{ p }}.html"{% if page == p %} class="active"{% endif %}>{{ label }}</a>
       {% endfor %}
     </nav>

@@ -1,0 +1,50 @@
+# Facilities 페이지 (facilities.html). 2026-12-21 교수님 제공: 플립칩 본더·TCAD·서버는 연구실 보유, 나머지는 S-FAB 공용 장비.
+intro: >-
+  NAS Lab runs its own bonding, simulation and computing resources and works daily in the
+  S-FAB Center, SeoulTech's shared semiconductor fabrication facility. Together they cover
+  the full unit-process flow for Cu hybrid bonding and 3D integration — deposition, etching,
+  CMP, bonding and metrology — on campus.
+intro_ko: >-
+  연구실 보유 장비와 학교 S-FAB 센터 공용 장비로 증착·식각·CMP·본딩·계측까지 하이브리드 본딩 단위 공정을
+  학교 안에서 직접 수행합니다.
+lab_owned:
+  - {name: Flip-Chip Bonder, model: SET, use: "Die-to-die and die-to-wafer bonding"}
+  - {name: TCAD, model: "Synopsys Sentaurus (10 licenses)", use: "Device and process simulation; reference-structure data generation (structure, pattern and temperature sweeps)"}
+  - {name: Computation Server, model: "Dell Precision 7960 Tower — Intel Xeon w9-3475X (36 cores, 72 threads), 192 GB DDR5, NVIDIA RTX A5000 24 GB, 2 TB SSD + 2 × 12 TB HDD", use: "TCAD and single-cell numerical simulator development"}
+sfab:
+  location: "S-FAB Center (Next-Generation Semiconductor Center), Seoul Technopark 1F, SeoulTech"
+  url: "https://seoultechlab.kr/LabInfo.asp?LabID=100"
+  note: "Shared university facility. NAS Lab students are among its main day-to-day users and help maintain most of the tools."
+  groups:
+    - name: Deposition
+      items:
+        - {name: Metal and Oxide Sputtering System, model: Sorona}
+        - {name: Inductively Coupled Plasma Chemical Vapor Deposition (ICP-CVD), model: Oxford Instruments}
+        - {name: Thermal Atomic Layer Deposition (ALD), model: NexusBe}
+        - {name: Plasma-Enhanced Atomic Layer Deposition (ALD), model: NexusBe}
+        - {name: Electroplating System, model: TKC}
+    - name: Lithography
+      items:
+        - {name: Spin Coater and Aligner, model: Midas System}
+        - {name: Wafer Aligning System, model: EV Group (EVG)}
+    - name: Etching and Cleaning
+      items:
+        - {name: Reactive Ion Etching (RIE), model: Oxford Instruments}
+        - {name: Inductively Coupled Plasma Reactive Ion Etching (ICP-RIE), model: GigaLane}
+        - {name: Wet Bench, model: Union}
+    - name: Thermal Processing
+      items:
+        - {name: Rapid Thermal Processing (RTP), model: Korea Vacuum Tech}
+        - {name: Vacuum Oven, model: Korea Vacuum Tech}
+    - name: Planarization, Bonding and Dicing
+      items:
+        - {name: Chemical Mechanical Polishing (CMP), model: G&P Technology}
+        - {name: Wafer Bonding System, model: EV Group (EVG)}
+        - {name: Stealth Dicing, model: DISCO}
+        - {name: Shear Tester, model: ""}
+    - name: Metrology
+      items:
+        - {name: 3D Digital Microscope, model: Keyence}
+        - {name: Surface Profiler (Alpha-Step), model: Bruker}
+        - {name: Four-Point Probe, model: CMT}
+        - {name: Vector Network Analyzer, model: Keysight}
