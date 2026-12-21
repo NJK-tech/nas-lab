@@ -16,7 +16,7 @@ from markupsafe import Markup, escape
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "_site"
-PAGES = ["index", "people", "research", "funding", "publications", "news", "gallery", "contact"]
+PAGES = ["index", "people", "research", "facilities", "funding", "publications", "news", "gallery", "contact"]
 
 PI_NAMES = re.compile(
     r"(J\. ?K\. Park\*?|Jong Kyung Park\*?|Jongkyung Park\*?|J\. k\. Park\*?|박종경)"
@@ -126,6 +126,7 @@ def main():
         funding_past=[f for f in [f for f in load("funding") if not f.get("hidden")] if f.get("type") != "education" and f["end"] < datetime.date.today()],
         education=[f for f in [f for f in load("funding") if not f.get("hidden")] if f.get("type") == "education"],
         topics=load("topics_ko"),
+        fac=load("facilities"),
         gallery=sorted(load("gallery"), key=lambda a: str(a["date"]), reverse=True),
     )
 

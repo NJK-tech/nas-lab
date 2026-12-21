@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Facilities{% endblock %}
+{% block description %}Facilities of NAS Lab, SeoulTech: flip-chip bonder, Synopsys Sentaurus TCAD and computation server, plus the S-FAB Center shared fab for Cu hybrid bonding — sputter, ALD, ICP-CVD, RIE, CMP, wafer bonder, stealth dicing and metrology. 연구실 장비·S-FAB 공정 장비.{% endblock %}
+{% block content %}
+<section class="page-head wrap"><p class="eyebrow">Facilities</p><h1>Where we build and measure</h1><p class="lede">{{ fac.intro }}</p><p lang="ko" class="topic-ko">{{ fac.intro_ko }}</p></section>
+<section class="wrap section">
+  <h2>Lab equipment</h2>
+  <div class="fac-lab">
+  <table class="alumni">
+    <thead><tr><th>Equipment</th><th>Model / specification</th><th>Use</th></tr></thead>
+    <tbody>{% for e in fac.lab_owned %}<tr><td><b>{{ e.name }}</b></td><td>{{ e.model }}</td><td>{{ e.use }}</td></tr>{% endfor %}</tbody>
+  </table>
+  {% if fac.lab_photo %}<figure class="fac-photo"><img src="{{ fac.lab_photo.src }}" alt="{{ fac.lab_photo.caption }}" loading="lazy"><figcaption>{{ fac.lab_photo.caption }}</figcaption></figure>{% endif %}
+  </div>
+</section>
+<section class="wrap section">
+  <h2>S-FAB Center (shared fab)</h2>
+  <p class="card-sub">{{ fac.sfab.location }}</p>
+  <p>{{ fac.sfab.note }} <a href="{{ fac.sfab.url }}" target="_blank" rel="noopener">Equipment list at the SeoulTech Central Laboratory →</a></p>
+  <div class="cards three">
+    {% for g in fac.sfab.groups %}
+    <div class="card"><h3>{{ g.name }}</h3>
+      <ul class="topic-list">{% for i in g["items"] %}<li>{{ i.name }}{% if i.model %} <span class="card-sub">— {{ i.model }}</span>{% endif %}</li>{% endfor %}</ul>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+<section class="wrap section recruit-inline" lang="ko">
+  <p>이 장비들로 직접 소자와 공정을 다뤄 보고 싶은 학생은 <a href="join.html">대학원생·학부연구생 모집 안내</a>를 확인해 주세요.</p>
+</section>
+{% endblock %}
