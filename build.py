@@ -149,6 +149,16 @@ def main():
         t["papers"] = sorted([p for p in published if pat.search(p["title"])], key=lambda p: -int(p["year"]))[:10]
         html = env.get_template("topic.html").render(page=t["slug"], page_lang="ko", t=t, r=research[t["research_id"]], **ctx)
         (OUT / f"{t['slug']}.html").write_text(html, encoding="utf-8")
+    # Korean recruitment page (join.html): alumni careers collected from people.yml
+    careers = []
+    for a in ctx["alumni"]:
+        now = (a.get("now") or "").strip()
+        if now and now not in careers:
+            careers.append(now)
+    join = load("join_ko")
+    if join:
+        html = env.get_template("join.html").render(page="join", page_lang="ko", j=join, careers=careers, **ctx)
+        (OUT / "join.html").write_text(html, encoding="utf-8")
     # 404 page (GitHub Pages serves it for unknown paths, e.g. old /subList/... links)
     (OUT / "404.html").write_text(env.get_template("404.html").render(page="404", **ctx), encoding="utf-8")
 
@@ -158,7 +168,7 @@ def main():
         today = datetime.date.today().isoformat()
         urls = "".join(
             f"  <url><loc>{base}/{'' if p == 'index' else p + '.html'}</loc><lastmod>{today}</lastmod></url>\n"
-            for p in PAGES + [t["slug"] for t in ctx["topics"]]
+            for p in PAGES + (["join"] if (OUT / "join.html").exists() else []) + [t["slug"] for t in ctx["topics"]]
         )
         (OUT / "sitemap.xml").write_text(
             '<?xml version="1.0" encoding="UTF-8"?>\n'

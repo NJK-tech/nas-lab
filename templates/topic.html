@@ -25,7 +25,7 @@
 {% endif %}
 <section class="wrap section recruit-inline" lang="ko">
   <h2>대학원생·학부연구생 모집</h2>
-  <p>{{ lab.name_ko }}은 석사·박사과정 대학원생과 학부연구생을 모집합니다. 관심 있는 학생은 박종경 교수(<a href="mailto:{{ lab.professor.email }}">{{ lab.professor.email }}</a>)에게 연락해 주세요.</p>
+  <p>{{ lab.name_ko }}은 석사·박사과정 대학원생과 학부연구생을 모집합니다. 관심 있는 학생은 박종경 교수(<a href="mailto:{{ lab.professor.email }}">{{ lab.professor.email }}</a>)에게 연락해 주세요. <a href="join.html">모집 안내 보기 →</a></p>
   <p class="topic-other">다른 연구 주제: {% for o in topics if o.slug != t.slug %}<a href="{{ o.slug }}.html">{{ o.title }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
 </section>
 {% endblock %}

@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}{{ j.title }}{% endblock %}
+{% block description %}{{ j.description }}{% endblock %}
+{% block content %}
+<section class="page-head wrap" lang="ko"><p class="eyebrow">Join us · 대학원생 모집</p><h1>{{ j.title }}</h1><p class="lede">{{ j.subtitle }}</p></section>
+<section class="wrap section topic-ko" lang="ko">
+  <p class="research-desc">{{ lab.intro_ko }}</p>
+  <h2>모집 과정</h2>
+  <ul class="topic-list">{% for p in j.positions %}<li><b>{{ p.name }}</b> — {{ p.text }}</li>{% endfor %}</ul>
+  <h2>연구 분야</h2>
+  <ul class="topic-list">{% for t in topics %}<li><a href="{{ t.slug }}.html">{{ t.title }}</a> — {{ t.subtitle }}</li>{% endfor %}</ul>
+  <h2>이 연구실에서 할 수 있는 것</h2>
+  <ul class="topic-list">{% for w in j.why %}<li>{{ w }}</li>{% endfor %}</ul>
+  {% if careers %}<h2>졸업생 진로</h2>
+  <ul class="keywords">{% for c in careers %}<li>{{ c }}</li>{% endfor %}</ul>
+  <p><a href="people.html">구성원·졸업생 보기 →</a></p>{% endif %}
+</section>
+<section class="wrap section recruit-inline" lang="ko">
+  <div class="recruit">
+    <h2>지원 방법</h2>
+    <ul class="topic-list">{% for a in j.apply %}<li>{{ a }}</li>{% endfor %}</ul>
+    <p>박종경 교수 <a href="mailto:{{ lab.professor.email }}?subject=%5B%EB%8C%80%ED%95%99%EC%9B%90%20%EC%A7%80%EC%9B%90%5D">{{ lab.professor.email }}</a> · 교수실 다빈치관 202호</p>
+    <a class="btn" href="mailto:{{ lab.professor.email }}?subject=%5B%EB%8C%80%ED%95%99%EC%9B%90%20%EC%A7%80%EC%9B%90%5D">메일로 지원·문의하기</a>
+  </div>
+</section>
+{% endblock %}
