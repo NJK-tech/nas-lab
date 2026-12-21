@@ -5,7 +5,7 @@
 <section class="page-head wrap"><p class="eyebrow">Facilities</p><h1>Where we build and measure</h1><p class="lede">{{ fac.intro }}</p><p lang="ko" class="topic-ko">{{ fac.intro_ko }}</p></section>
 <section class="wrap section">
   <h2>Lab equipment</h2>
-  <div class="fac-lab">
+  <div class="{% if fac.lab_photo %}fac-lab{% endif %}">
   <table class="alumni">
     <thead><tr><th>Equipment</th><th>Model / specification</th><th>Use</th></tr></thead>
     <tbody>{% for e in fac.lab_owned %}<tr><td><b>{{ e.name }}</b></td><td>{{ e.model }}</td><td>{{ e.use }}</td></tr>{% endfor %}</tbody>
