@@ -33,7 +33,7 @@ professor:
   email: jkpark1@seoultech.ac.kr
   phone: +82-2-970-9795
   office: "#202, Davinci Hall, SeoulTech"
-  photo: assets/img/site/professor-park-2026-closeup.jpg
+  photo: assets/img/site/professor-park-2026-portrait.jpg
   education:
     - {period: "2014", text: "Ph.D., Electrical Engineering, Korea Advanced Institute of Science and Technology (KAIST)"}
     - {period: "2010", text: "M.S., Electrical Engineering, Korea Advanced Institute of Science and Technology (KAIST)"}
