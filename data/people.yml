@@ -52,5 +52,5 @@ alumni:
   - {name: Narim Kim, degree: ug, major: Chemical and Biomolecular Engineering, photo: "assets/img/people/59329008c6ad.jpg"}
   - {name: Siheon Kim, degree: ug, major: Electrical and Information Engineering, photo: "assets/img/people/5589f21e914e.jpg"}
   - {name: Jeonghoon Moon, degree: ug, major: Electrical and Information Engineering, photo: "assets/img/people/d484946b6019.jpg"}
-  - {name: Seungho Lee, degree: ug, major: Electrical Engineering, photo: "assets/img/people/bc7e04b4e5e1.jpg"}
-  - {name: Donghwan Shin, degree: ug, major: Electrical Engineering, photo: "assets/img/people/a571b0edacdb.jpg"}
+  - {name: Seungho Lee, degree: ug, major: Electrical Engineering, now: Applied Materials, photo: "assets/img/people/bc7e04b4e5e1.jpg"}
+  - {name: Donghwan Shin, degree: ug, major: Electrical Engineering, now: SK hynix, photo: "assets/img/people/a571b0edacdb.jpg"}
