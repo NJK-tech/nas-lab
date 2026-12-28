@@ -1,13 +1,13 @@
 {% extends "base.html" %}
 {% block title %}Contact{% endblock %}
-{% block description %}Contact the Nano-AI Semiconductor Laboratory (NAS Lab), SeoulTech. We are recruiting M.S./Ph.D. students and undergraduate researchers. 대학원생·학부연구생 모집.{% endblock %}
+{% block description %}Contact the Nano-AI Semiconductor Laboratory (NAS Lab), SeoulTech. We are recruiting M.S./Ph.D. students. 대학원생 모집.{% endblock %}
 {% block content %}
 <section class="page-head wrap"><p class="eyebrow">Contact</p><h1>Get in touch</h1></section>
 <section class="wrap section split">
   <div>
     <h2>Join us</h2>
     <p class="lede">{{ lab.recruiting }}</p>
-    <p lang="ko"><a href="join.html">대학원생·학부연구생 모집 안내 (한국어) →</a></p>
+    <p lang="ko"><a href="join.html">대학원생 모집 안내 (한국어) →</a></p>
     <table class="alumni">
       <thead><tr><th>Role</th><th>Name</th><th>Email</th></tr></thead>
       <tbody>{% for c in lab.contact.people %}<tr><td>{{ c.role }}</td><td>{{ c.name }}</td><td><a href="mailto:{{ c.email }}">{{ c.email }}</a></td></tr>{% endfor %}</tbody>
