@@ -1,4 +1,7 @@
 # 최신 소식이 위로 오도록 추가합니다. date: YYYY-MM-DD
+- date: 2026-12-29
+  title: Paper accepted in IEEE Transactions on Components, Packaging and Manufacturing Technology
+  body: "Our paper, \"Plasma-Induced Cu₂O Self-Planarization for CMP-Margin-Tolerant Cu/Dielectric Hybrid Bonding,\" has been accepted for publication in IEEE Transactions on Components, Packaging and Manufacturing Technology. Kyung Min Shin and Yeon Ju Kim, who contributed equally, show that an O₂ plasma treatment followed by a dilute H₂SO₄ dip reduces Cu dishing by more than 50% across all investigated pad patterns, enabling Cu/dielectric hybrid bonding at 250 °C. This work was carried out with Prof. Seul Ki Hong. Congratulations!"
 - date: 2026-12-21
   title: Ten presentations at KCS 2027
   body: "Our lab will give ten presentations, six oral and four poster, at the 34th Korean Conference on Semiconductors (KCS 2027), to be held in Gangneung, Korea, January 26–29, 2027. The talks and posters cover 3D NAND flash memory reliability and modeling, Cu–Cu and hybrid bonding processes, and two undergraduate research projects. Congratulations!"
